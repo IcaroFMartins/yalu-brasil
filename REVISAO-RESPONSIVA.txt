@@ -1,0 +1,17 @@
+YALU BRASIL — SITE V4
+Refinamentos responsivos aplicados em 08/12/2026.
+
+Arquivos alterados:
+- index.html: ajustes de navegação, breakpoints para notebook/tablet/celular, carrossel, grids, formulários, botões, modais e espaçamentos.
+- natal.html: ajustes responsivos da campanha de Natal, alinhamento dos cards e adaptação para tablet/celular.
+
+Preservado:
+- Todas as imagens e vídeos originais, sem alteração de conteúdo.
+- Textos, preços, links, funcionalidades JavaScript e identidade visual.
+- Efeito glassmorphism dos cards.
+
+Validação técnica:
+- CSS analisado sem erros sintáticos pelo parser.
+- Assets comparados por SHA-256 com o ZIP original.
+
+Antes da publicação, recomenda-se conferência visual em dispositivos físicos e navegadores reais.

@@ -1,0 +1,1981 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#FAF7F2" />
+<meta name="description" content="Yalu Brasil: mini spa urbano no Bom Fim, Porto Alegre, com atendimento humanizado. Drenagem linfática, massoterapia, skincare, Spa dos Pés e Beauty, com planos de tratamento e agendamento pelo WhatsApp." />
+<link rel="icon" href="data:," />
+<title>Yalu Brasil | Beleza, bem-estar e autocuidado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --teal:#49656B;
+  --teal-dark:#344E53;
+  --peach:#FDE4DA;
+  --peach-deep:#EBC8B5;
+  --sand:#E6CBAA;
+  --serenity:#BDC0C2;
+  --paper:#FAF7F2;
+  --white:#FFF9F2;
+  --earth:#6B4E3D;
+  --cocoa:#8B5538;
+  --body:#5C4A3E;
+  --line:#D9C9B9;
+  --sage:#E8E5DD;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"DM Sans",Arial,sans-serif;
+  --glass-edge:rgba(255,255,255,.5);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{
+  margin:0;
+  color:var(--body);
+  font-family:var(--sans);
+  font-size:15.5px;
+  line-height:1.65;
+  background:var(--paper);
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--serif);color:var(--teal);font-weight:600;letter-spacing:-.02em;margin:0}
+.section-wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+section{padding:104px 0}
+.eyebrow{display:block;margin-bottom:14px;color:var(--earth);font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.lead{max-width:520px;font-size:15.5px;line-height:1.85;color:#6d584a}
+.text-link{display:inline-flex;align-items:center;gap:8px;min-height:40px;color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.04em;border-bottom:1px solid var(--teal);padding-bottom:2px;transition:color .2s ease,border-color .2s ease}
+.text-link:hover{color:var(--earth);border-color:var(--earth)}
+.pill{display:inline-flex;align-items:center;min-height:28px;padding:4px 14px;border-radius:40px;background:var(--peach);color:var(--earth);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.button{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:46px;padding:10px 22px;border-radius:40px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:.2s ease;cursor:pointer;border:0;font-family:var(--sans)}
+.button::after{content:"";position:absolute;inset:-5px;border:1px solid rgba(73,101,107,.5);border-radius:46px;pointer-events:none;transition:.2s ease}
+.button:hover::after{inset:-7px}
+.button-primary{background:var(--teal);color:var(--white)}
+.button-primary:hover{background:var(--teal-dark);transform:translateY(-2px)}
+.button-outline{border:1px solid var(--teal);color:var(--teal);background:transparent}
+.button-outline:hover{background:var(--peach)}
+.button-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+
+/* ---------- Cabeçalho ---------- */
+.site-header{
+  min-height:102px;padding:12px max(24px,calc((100vw - 1120px)/2));
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  border-bottom:1px solid var(--line);
+  background:rgba(250,247,242,.94);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  position:sticky;top:0;z-index:40;
+}
+.brand{display:inline-flex;align-items:center;min-height:44px}
+.brand img{width:264px;height:auto}
+.main-nav{display:flex;align-items:center;gap:10px}
+.main-nav a{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);border-radius:30px;transition:.2s ease}
+.main-nav a:hover{color:var(--earth);background:rgba(253,228,218,.7)}
+.main-nav a.nav-cta{background:var(--teal);color:var(--white);padding:6px 18px;margin-left:8px}
+.main-nav a.nav-cta:hover{background:var(--teal-dark);color:var(--white)}
+.gift-egg{flex:none;align-self:center;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-left:20px;padding:0;border-radius:50%;border:1px solid rgba(230,203,170,.95);background:rgba(253,228,218,.5);color:var(--earth);cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease}
+.gift-egg svg{width:17px;height:17px;display:block}
+.gift-egg:hover{background:var(--peach);color:var(--teal);transform:translateY(-1px) rotate(-7deg)}
+.gift-egg:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--white);color:var(--teal);font-size:19px;cursor:pointer;align-items:center;justify-content:center}
+@media (max-width:1180px) and (min-width:861px){
+  .brand img{width:216px}
+  .main-nav{gap:6px}
+  .main-nav a{padding:6px 7px;font-size:10.5px;letter-spacing:.1em}
+  .main-nav a.nav-cta{padding:6px 14px;margin-left:4px}
+  .gift-egg{margin-left:12px}
+}
+@media (max-width:860px){
+  .brand img{width:208px}
+  .site-header{min-height:88px}
+}
+
+/* ---------- Hero ---------- */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:54px 76px;padding-top:104px;padding-bottom:110px;width:min(1300px,calc(100% - 48px))}
+.hero h1{font-size:clamp(38px,4.4vw,54px);line-height:1.08;margin-bottom:24px}
+.hero h1 em{color:var(--earth);font-weight:500}
+.hero .lead{max-width:460px;line-height:1.8}
+.hero .eyebrow{margin-bottom:20px}
+.hero .button-row{margin-top:38px}
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center}
+.hero-photo{width:min(72%,300px);aspect-ratio:4/4.4;border-radius:999px 999px 18px 18px;overflow:hidden;box-shadow:0 24px 44px rgba(107,78,61,.22)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo svg{width:100%;height:100%;display:block}
+.hero-plant{transform-box:view-box;transform-origin:200px 438px;animation:hero-wind 5.6s ease-in-out infinite alternate}
+.hero-leaf{transform-box:view-box}
+.hero-leaf--l{transform-origin:200px 356px;animation:hero-leaf-l 5.6s ease-in-out infinite alternate}
+.hero-leaf--r{transform-origin:200px 322px;animation:hero-leaf-r 5.6s ease-in-out -1.4s infinite alternate}
+@keyframes hero-wind{from{transform:rotate(-2.3deg)}to{transform:rotate(.7deg)}}
+@keyframes hero-leaf-l{from{transform:rotate(-3.4deg)}to{transform:rotate(1deg)}}
+@keyframes hero-leaf-r{from{transform:rotate(-2.6deg)}to{transform:rotate(1.4deg)}}
+.hero-visual::before{content:"";position:absolute;width:min(80%,330px);aspect-ratio:4/4.4;border:1px solid rgba(107,78,61,.35);border-radius:999px 999px 18px 18px;transform:translate(14px,14px)}
+.floating-note{position:absolute;right:4%;bottom:6%;width:104px;height:104px;border-radius:50%;background:var(--peach);color:var(--earth);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--serif);font-style:italic;font-size:13.5px;line-height:1.35;padding:12px;box-shadow:0 14px 28px rgba(107,78,61,.18)}
+.hero-bottom{grid-column:1/-1;display:flex;justify-content:flex-end;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(107,78,61,.3);padding-top:24px;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--earth)}
+
+/* ---------- Seções ---------- */
+.section-heading{max-width:640px;margin-bottom:44px}
+.section-heading h2,.rituals-heading h2{font-size:clamp(36px,4.4vw,52px);line-height:1.12}
+.section-heading p,.rituals-heading p{margin-top:12px}
+
+/* ---------- Rituais (glass) ---------- */
+.ritual-carousel{display:flex;gap:14px;margin-top:40px}
+.ritual-slide{
+  position:relative;flex:1 1 0;min-width:0;height:480px;border:0;padding:0;cursor:pointer;text-align:left;
+  border-radius:999px 999px 16px 16px;overflow:hidden;background:var(--serenity);
+  font-family:var(--sans);transition:flex .55s cubic-bezier(.22,.8,.3,1);
+}
+.ritual-slide img.ritual-slide-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ritual-slide img.ritual-slide-image--drenagem{top:0;bottom:auto;height:47%;object-position:50% 25%;transition:height .55s cubic-bezier(.22,.8,.3,1)}
+.ritual-slide:not(.is-active) img.ritual-slide-image--drenagem{height:33%}
+.ritual-slide-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(52,78,83,.06) 40%,rgba(52,78,83,.38))}
+.ritual-slide-content{
+  position:absolute;z-index:2;inset:auto 10px 10px;padding:16px 13px;
+  border:1px solid rgba(255,255,255,.28);border-radius:14px;
+  background:rgba(250,247,242,.12);
+  -webkit-backdrop-filter:blur(10px) saturate(120%);backdrop-filter:blur(10px) saturate(120%);
+  color:var(--white);display:flex;flex-direction:column;align-items:flex-start;gap:6px;
+  transition:transform .55s cubic-bezier(.22,.8,.3,1);
+}
+.ritual-slide-content>*{max-width:100%;min-width:0}
+.ritual-slide:not(.is-active) .ritual-slide-content strong{font-size:15.5px;line-height:1.28}
+.ritual-slide.is-active .ritual-slide-content{transform:translateY(-10px)}
+.ritual-slide-content .eyebrow{color:#F3E3D3;margin-bottom:2px;font-size:8.5px;letter-spacing:.13em;line-height:1.55;overflow-wrap:break-word}
+.ritual-slide-content strong{font-family:var(--serif);font-weight:600;font-size:clamp(19px,1.8vw,25px);line-height:1.18;letter-spacing:-.01em;overflow-wrap:break-word}
+.ritual-description{font-size:12.5px;line-height:1.6;color:#FBF3EA;opacity:0;max-height:0;overflow:hidden;overflow-wrap:break-word;transition:.45s ease}
+.ritual-action{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:0;transition:.45s ease}
+.ritual-slide.is-active{flex:2.15 1 0}
+.ritual-slide.is-active .ritual-description,.ritual-slide.is-active .ritual-action{opacity:1;max-height:130px}
+.ritual-detail-panel{
+  margin-top:22px;background:rgba(255,249,242,.82);border:1px solid rgba(255,255,255,.85);border-radius:20px;
+  padding:30px clamp(22px,4vw,40px);display:grid;grid-template-columns:1.25fr .75fr;gap:30px;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  box-shadow:0 18px 36px rgba(107,78,61,.12);
+}
+.ritual-detail-panel h3{font-size:clamp(27px,3vw,36px);margin-bottom:10px}
+.ritual-detail-note{font-size:13.5px;color:var(--earth);margin-top:10px}
+.ritual-detail-meta{display:flex;flex-direction:column;gap:16px;justify-content:center}
+.ritual-detail-meta .meta-row{display:flex;gap:34px;flex-wrap:wrap}
+.ritual-detail-meta span{display:block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--earth);margin-bottom:3px}
+.ritual-detail-meta strong{font-size:16.5px;color:var(--teal)}
+.carousel-hint{font-size:12px;color:var(--earth);text-align:center;margin-top:16px}
+
+/* ---------- Spa dos Pés ---------- */
+.spa-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,60px);align-items:stretch}
+.spa-art{display:flex;flex-direction:column;gap:12px}
+.spa-media{position:relative;flex:1 1 auto;border-radius:20px;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.28);background:#C8A180;aspect-ratio:992/1416;cursor:pointer}
+.spa-media-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.spa-media img.spa-media-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .55s ease}
+.spa-media.is-revealed img.spa-media-img{opacity:0}
+.spa-media:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
+@media (hover:hover) and (pointer:fine){
+  .spa-media:hover img.spa-media-img,.spa-media:focus-visible img.spa-media-img{opacity:0}
+}
+.spa-media-hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:2;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:40px;background:rgba(52,78,83,.74);color:#FFF9F2;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;pointer-events:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:opacity .35s ease}
+.spa-media.is-revealed .spa-media-hint{opacity:0}
+@media (hover:hover) and (pointer:fine){
+  .spa-media:hover .spa-media-hint{opacity:0}
+}
+.spa-media-caption{margin:0;font-size:13px;line-height:1.6;color:#E9E1D2;text-align:center}
+.spa-copy{display:flex;flex-direction:column}
+.spa-copy h2{font-size:clamp(36px,4.4vw,52px);margin-bottom:14px}
+.proposal-list{display:grid;grid-template-rows:repeat(3,1fr);gap:14px;margin-top:26px;flex:1}
+.proposal{background:rgba(255,249,242,.8);border:1px solid rgba(255,255,255,.85);border-radius:16px;padding:22px 24px;display:flex;flex-direction:column;justify-content:center}
+.proposal-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.proposal h3{font-size:21px}
+.proposal .p-price{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--earth);white-space:nowrap}
+.proposal .p-meta{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.proposal p{margin:8px 0 0;font-size:14px}
+a.proposal{display:flex;text-decoration:none;color:inherit;cursor:pointer;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+a.proposal:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(52,78,83,.18)}
+a.proposal:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
+.proposal .proposal-name{display:flex;flex-direction:column;gap:3px}
+.proposal .proposal-name h3{margin:0}
+.proposal .proposal-name .p-meta{margin:0}
+.spa-extra{margin-top:16px;font-size:14px;color:var(--earth)}
+.spa-copy .button-row{justify-content:flex-end}
+.pro-card--kath .pro-actions{justify-content:flex-end;margin-left:auto;width:100%}
+
+
+/* ---------- Planos ---------- */
+.plans-band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plans-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,60px);align-items:start}
+.plans-grid h2{font-size:clamp(34px,4vw,48px);line-height:1.14;margin-bottom:14px}
+.plans-grid h2 em{color:var(--earth);font-weight:500}
+.plan-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.plan-fact{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px}
+.plan-fact b{display:block;font-family:var(--serif);font-size:24px;color:var(--teal);margin-bottom:6px}
+.plan-fact p{margin:0;font-size:13.5px}
+
+/* ---------- Catálogo (modal) ---------- */
+.catalog-modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:20px}
+.catalog-modal.open{display:flex}
+.catalog-backdrop{position:absolute;inset:0;background:rgba(52,78,83,.55);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.catalog-dialog{position:relative;width:min(920px,100%);max-height:88vh;display:flex;flex-direction:column;background:var(--paper);border-radius:24px;box-shadow:0 32px 64px rgba(52,78,83,.35);overflow:hidden}
+.catalog-dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:28px clamp(22px,4vw,40px) 18px;border-bottom:1px solid var(--line)}
+.catalog-dialog-head h2{font-size:clamp(28px,3.4vw,38px);line-height:1.15}
+.catalog-dialog-head p{margin:8px 0 0;font-size:14px;max-width:560px}
+.catalog-close{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--white);color:var(--teal);font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:.2s ease;font-family:var(--sans)}
+.catalog-close:hover{background:var(--peach);color:var(--earth)}
+.catalog-dialog-body{overflow-y:auto;padding:26px clamp(22px,4vw,40px) 34px;scrollbar-width:thin;scrollbar-color:rgba(107,78,61,.45) transparent}
+.catalog-grid{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
+body.modal-open{overflow:hidden}
+.catalog-card{background:rgba(255,249,242,.85);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:30px clamp(20px,3vw,34px);box-shadow:0 16px 32px rgba(107,78,61,.1)}
+.catalog-card h3{font-size:27px;margin-bottom:4px}
+.catalog-card .cat-sub{font-size:13.5px;margin:0 0 10px}
+.price-list{list-style:none;margin:0;padding:0}
+.price-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.price-list li:last-child{border-bottom:0}
+.price-list .p-name{font-size:14.5px}
+.price-list .p-name small{display:block;font-size:12px;color:var(--earth)}
+.price-list .p-value{font-weight:700;color:var(--teal);font-size:14.5px;white-space:nowrap;text-align:right}
+.catalog-note{font-size:13px;color:var(--earth);margin:16px 0 4px}
+
+/* ---------- Pop-up Natal ---------- */
+.natal-modal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:18px}
+.natal-modal.open{display:flex}
+.natal-backdrop{position:absolute;inset:0;background:rgba(52,78,83,.58);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.natal-dialog{position:relative;width:min(540px,100%);max-height:92vh;overflow-y:auto;background:rgba(255,249,242,.94);border:1px solid rgba(255,255,255,.9);border-radius:26px;box-shadow:0 32px 70px rgba(52,78,83,.38);-webkit-backdrop-filter:blur(18px) saturate(130%);backdrop-filter:blur(18px) saturate(130%);padding:0;scrollbar-width:thin}
+.natal-dialog-top{background:linear-gradient(135deg,var(--teal-dark) 0%,var(--teal) 58%,#5A7A80 100%);color:var(--white);padding:30px 32px 26px;position:relative;overflow:hidden}
+.natal-dialog-top::after{content:"";position:absolute;right:-36px;top:-36px;width:150px;height:150px;border-radius:50%;background:rgba(253,228,218,.22);pointer-events:none}
+.natal-kicker{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--peach);margin-bottom:12px}
+.natal-kicker::before{content:"";width:22px;height:1px;background:var(--peach);display:inline-block}
+.natal-dialog-top h2{color:var(--white);font-size:clamp(32px,5vw,42px);line-height:1.05;margin:0}
+.natal-dialog-top h2 em{color:var(--peach);font-weight:500}
+.natal-subtitle{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.4;color:#FDEFE8;margin:8px 0 0}
+.natal-close{position:absolute;top:16px;right:16px;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);color:var(--white);font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:.2s ease;font-family:var(--sans);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.natal-close:hover{background:var(--peach);color:var(--earth);border-color:var(--peach)}
+.natal-body{padding:24px 32px 30px}
+.natal-lead{margin:0;font-size:15px;line-height:1.7;color:var(--body)}
+.natal-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.natal-item{background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.95);border-radius:16px;padding:16px 18px;box-shadow:0 10px 22px rgba(107,78,61,.08)}
+.natal-item-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.natal-item h3{font-size:19px;line-height:1.2}
+.natal-item .natal-tag{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);white-space:nowrap}
+.natal-item p{margin:6px 0 0;font-size:13.5px;line-height:1.6;color:var(--body)}
+.natal-prices{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.natal-price{display:inline-flex;align-items:center;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:6px 12px;font-size:13px;color:var(--body)}
+.natal-price strong{font-family:var(--serif);color:var(--teal);font-size:15px}
+.natal-gift{background:var(--peach);border-color:rgba(255,255,255,.7)}
+.natal-gift p{color:var(--earth);font-size:14px}
+.natal-gift-card{padding:0;overflow:visible;background:transparent;border:0;box-shadow:none}
+.gift-cover{background:#33381F;background:linear-gradient(160deg,#3A4024 0%,#2E331B 100%);color:#D8B978;padding:26px 22px 22px;text-align:center;position:relative}
+.gift-cover::after{content:"";position:absolute;left:50%;bottom:12px;transform:translateX(-50%);width:28px;height:1px;background:rgba(216,185,120,.55)}
+.gift-cover-brand{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:#D8B978;line-height:1;margin:0;padding-left:.34em}
+.gift-cover-sub{display:block;margin-top:7px;font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:rgba(216,185,120,.85);padding-left:.42em}
+.gift-cover-tag{display:inline-block;margin-top:16px;font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#EFE6D2;border:1px solid rgba(239,230,210,.38);border-radius:30px;padding:5px 11px}
+.gift-inner{position:relative;padding:20px 20px 18px 22px;background:#FDE4DA;background:linear-gradient(180deg,#FBE9DC 0%,#FDE4DA 100%);overflow:hidden}
+.gift-inner::before{content:"";position:absolute;right:-34px;top:-34px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.38);pointer-events:none}
+.gift-inner::after{content:"";position:absolute;left:-42px;bottom:-48px;width:120px;height:120px;border-radius:50%;background:rgba(230,203,170,.35);pointer-events:none}
+.gift-branch{position:absolute;right:10px;top:14px;width:34px;height:92px;color:#4A5130;opacity:.55;pointer-events:none}
+.gift-quote{position:relative;z-index:1;margin:0 38px 16px 0 !important;font-family:var(--serif);font-style:italic;font-size:16.5px !important;line-height:1.5;color:#3A4024 !important}
+.gift-inner .natal-item-head{position:relative;z-index:1}
+.gift-inner .natal-item-head h3{color:#3A4024}
+.gift-desc{position:relative;z-index:1;margin:8px 0 0 !important;font-size:13.5px;line-height:1.65;color:var(--body) !important}
+.gift-features{position:relative;z-index:1;list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid rgba(58,64,36,.18);display:flex;flex-wrap:wrap;gap:6px 14px}
+.gift-features li{font-size:12.5px;line-height:1.45;color:#4A402E;display:flex;align-items:center;gap:6px}
+.gift-features li::before{content:"";width:5px;height:5px;border-radius:50%;background:#8A7A3A;flex:none}
+.gift-note{position:relative;z-index:1;margin:12px 0 0 !important;font-size:13px !important;line-height:1.6;color:#5A4632 !important;font-style:italic}
+.gift-note strong{font-style:normal}
+.gift-meta{position:relative;z-index:1;margin:8px 0 0 !important;font-size:12.5px !important;color:var(--earth) !important}
+.gift-price{position:relative;z-index:1;display:flex;justify-content:center;margin:16px 0 6px}
+.gift-price-value{display:inline-flex;align-items:center;justify-content:center;background:#3A4024;background:linear-gradient(160deg,#3A4024 0%,#2E331B 100%);color:#F3D98B;border:1px solid rgba(216,185,120,.55);border-radius:999px;padding:12px 34px 14px;font-family:var(--serif);font-size:38px;font-weight:700;line-height:1;letter-spacing:.01em;white-space:nowrap;box-shadow:0 12px 26px rgba(58,64,36,.32),0 0 0 4px rgba(216,185,120,.18)}
+@media (max-width:480px){
+  .gift-price-value{font-size:34px;padding:11px 28px 13px}
+}
+.gift-inner .natal-wa{position:relative;z-index:1;background:#3A4024}
+.gift-inner .natal-wa:hover{background:#2E331B}
+/* Gift Card interativo: fechado, todo verde só com o logo; hover/toque abre na vertical, como dobra em três partes (de cima e de baixo) */
+.gift-scene{perspective:1200px;cursor:pointer}
+.gift-book{position:relative;transform-style:preserve-3d;border-radius:16px}
+.gift-inside{position:relative;border:1px solid rgba(255,255,255,.8);border-radius:16px;box-shadow:0 10px 22px rgba(107,78,61,.08);overflow:hidden}
+.gift-inside .gift-inner{background-image:linear-gradient(180deg,transparent calc(33.33% - 1px),rgba(58,64,36,.13) 33.33%,transparent calc(33.33% + 1px)),linear-gradient(180deg,transparent calc(66.66% - 1px),rgba(58,64,36,.13) 66.66%,transparent calc(66.66% + 1px)),linear-gradient(180deg,#FBE9DC 0%,#FDE4DA 100%)}
+.gift-flap{position:absolute;left:0;right:0;height:50.5%;z-index:3;background:#2E331B;background:linear-gradient(165deg,#3A4024 0%,#2E331B 100%);transition:transform .85s cubic-bezier(.22,.8,.3,1),opacity .45s ease .35s;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.gift-flap--top{top:0;border-radius:16px 16px 0 0;transform-origin:top center;box-shadow:0 1px 0 rgba(216,185,120,.28),0 10px 18px rgba(46,51,27,.18)}
+.gift-flap--bottom{bottom:0;border-radius:0 0 16px 16px;transform-origin:bottom center;box-shadow:0 -1px 0 rgba(216,185,120,.28),0 -10px 18px rgba(46,51,27,.18)}
+.gift-cover-logo{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;color:#D8B978;pointer-events:none;transition:opacity .3s ease,transform .45s ease}
+.gift-cover-logo svg{width:62px;height:62px;flex:none}
+.gift-cover-logo .gift-cover-brand{font-size:27px}
+.gift-card-interactive.is-open .gift-flap--top{transform:rotateX(94deg);opacity:0;pointer-events:none}
+.gift-card-interactive.is-open .gift-flap--bottom{transform:rotateX(-94deg);opacity:0;pointer-events:none}
+.gift-card-interactive.is-open .gift-cover-logo{opacity:0;transform:scale(.92);pointer-events:none}
+@media (hover:hover) and (pointer:fine){
+  .gift-card-interactive:hover .gift-flap--top,.gift-card-interactive:focus-within .gift-flap--top{transform:rotateX(94deg);opacity:0;pointer-events:none}
+  .gift-card-interactive:hover .gift-flap--bottom,.gift-card-interactive:focus-within .gift-flap--bottom{transform:rotateX(-94deg);opacity:0;pointer-events:none}
+  .gift-card-interactive:hover .gift-cover-logo,.gift-card-interactive:focus-within .gift-cover-logo{opacity:0;transform:scale(.92);pointer-events:none}
+}
+.gift-open-layout{position:relative;z-index:1;display:grid;grid-template-columns:1fr 118px;gap:14px;align-items:start;margin-top:8px}
+.gift-open-layout .gift-desc{margin:0 !important}
+.gift-photo-slot{aspect-ratio:1/1;border:1.5px dashed rgba(58,64,36,.5);border-radius:12px;background:rgba(255,255,255,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;padding:10px;color:#4A5130}
+.gift-photo-slot svg{width:26px;height:26px;opacity:.75}
+.gift-photo-slot strong{font-size:12px;line-height:1.3;color:#3A4024}
+.gift-photo-slot span{font-size:10.5px;line-height:1.35;color:var(--earth)}
+.gift-toggle{display:flex;margin:12px auto 0;background:none;border:0;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);cursor:pointer;padding:8px 10px;text-decoration:underline;text-underline-offset:3px}
+.gift-toggle:hover{color:var(--earth)}
+.gift-toggle:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:6px}
+/* Brilho natalino: luz quente e estrelinhas ao redor do cartão aberto */
+.gift-sparkles{position:absolute;inset:-16px -12px;z-index:4;pointer-events:none;opacity:0;transition:opacity .55s ease}
+.gift-sparkles i{position:absolute;width:11px;height:11px;background:radial-gradient(circle,#FFE9A8 0%,#EFC65C 55%,rgba(239,198,92,0) 78%);clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%);animation:gift-twinkle 1.5s ease-in-out infinite alternate}
+.gift-sparkles i:nth-child(1){top:2%;left:6%}
+.gift-sparkles i:nth-child(2){top:-6px;right:14%;width:8px;height:8px;animation-delay:.35s}
+.gift-sparkles i:nth-child(3){top:22%;right:-8px;width:13px;height:13px;animation-delay:.7s}
+.gift-sparkles i:nth-child(4){top:48%;left:-10px;animation-delay:.2s}
+.gift-sparkles i:nth-child(5){bottom:18%;right:-6px;width:9px;height:9px;animation-delay:.9s}
+.gift-sparkles i:nth-child(6){bottom:-8px;left:22%;width:12px;height:12px;animation-delay:.5s}
+.gift-sparkles i:nth-child(7){bottom:6%;left:4%;width:8px;height:8px;animation-delay:1.1s}
+.gift-sparkles i:nth-child(8){top:10%;left:44%;width:7px;height:7px;animation-delay:1.3s}
+.gift-sparkles i:nth-child(9){top:-10px;left:34%;width:6px;height:6px;animation-delay:.15s}
+.gift-sparkles i:nth-child(10){top:64%;right:-11px;width:7px;height:7px;animation-delay:.55s}
+.gift-sparkles i:nth-child(11){bottom:-11px;right:30%;width:8px;height:8px;animation-delay:1.45s}
+.gift-sparkles i:nth-child(12){top:36%;left:-12px;width:6px;height:6px;animation-delay:1.6s}
+@keyframes gift-twinkle{from{transform:scale(.55) rotate(0deg);opacity:.35}to{transform:scale(1.15) rotate(28deg);opacity:1}}
+/* Luz quente que se espalha ao redor quando o cartão abre */
+.gift-warm-light{position:absolute;inset:-32px -24px;z-index:0;background:radial-gradient(ellipse 62% 56% at 50% 50%,rgba(255,224,148,.62) 0%,rgba(255,192,92,.3) 44%,rgba(255,172,72,0) 72%);opacity:0;transition:opacity .8s ease .15s;pointer-events:none}
+.gift-inside{z-index:1}
+.gift-card-interactive.is-open .gift-warm-light{opacity:1}
+@media (hover:hover) and (pointer:fine){
+  .gift-card-interactive:hover .gift-warm-light,.gift-card-interactive:focus-within .gift-warm-light{opacity:1}
+}
+/* Laço dourado: surge junto com a dobra, no topo da face interna */
+.gift-bow{position:absolute;left:50%;top:-22px;z-index:5;width:78px;height:50px;transform:translateX(-50%) translateY(12px) scale(.3) rotate(-12deg);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .65s cubic-bezier(.34,1.45,.64,1) .28s;filter:drop-shadow(0 7px 12px rgba(146,104,20,.4))}
+.gift-bow svg{width:100%;height:100%;display:block}
+.gift-card-interactive.is-open .gift-bow{opacity:1;transform:translateX(-50%) translateY(0) scale(1) rotate(0deg)}
+.gift-card-interactive.is-open .gift-bow svg{animation:gift-bow-sway 2.8s ease-in-out .95s infinite alternate;transform-origin:50% 60%}
+@keyframes gift-bow-sway{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
+@media (hover:hover) and (pointer:fine){
+  .gift-card-interactive:hover .gift-bow,.gift-card-interactive:focus-within .gift-bow{opacity:1;transform:translateX(-50%) translateY(0) scale(1) rotate(0deg)}
+  .gift-card-interactive:hover .gift-bow svg,.gift-card-interactive:focus-within .gift-bow svg{animation:gift-bow-sway 2.8s ease-in-out .95s infinite alternate;transform-origin:50% 60%}
+}
+.gift-card-interactive.is-open .gift-sparkles{opacity:1}
+.gift-card-interactive.is-open .gift-inside{box-shadow:0 0 0 1px rgba(239,198,92,.35),0 0 34px rgba(255,183,77,.5),0 0 74px rgba(255,160,60,.28),0 14px 30px rgba(107,78,61,.14)}
+@media (hover:hover) and (pointer:fine){
+  .gift-card-interactive:hover .gift-sparkles,.gift-card-interactive:focus-within .gift-sparkles{opacity:1}
+  .gift-card-interactive:hover .gift-inside,.gift-card-interactive:focus-within .gift-inside{box-shadow:0 0 0 1px rgba(239,198,92,.35),0 0 34px rgba(255,183,77,.5),0 0 74px rgba(255,160,60,.28),0 14px 30px rgba(107,78,61,.14)}
+}
+@media (max-width:480px){
+  .gift-open-layout{grid-template-columns:1fr 104px;gap:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  .gift-flap,.gift-cover-logo,.gift-bow,.gift-warm-light{transition:none}
+  .gift-sparkles i,.gift-bow svg{animation:none !important}
+}
+.natal-wa{display:inline-flex;align-items:center;gap:7px;margin-top:12px;min-height:38px;padding:8px 16px;border-radius:40px;background:var(--teal);color:var(--white);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.2s ease}
+.natal-wa:hover{background:var(--teal-dark);transform:translateY(-1px)}
+.natal-wa:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.natal-price-big{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--teal);white-space:nowrap}
+.natal-consult{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--earth);white-space:nowrap}
+.natal-versions{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.natal-versions li{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.natal-versions .v-info{display:flex;flex-direction:column;gap:1px;min-width:0}
+.natal-versions .v-info strong{font-size:13.5px;color:var(--teal);line-height:1.35}
+.natal-versions .v-info span{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--earth)}
+.natal-versions .natal-wa{margin-top:0;min-height:34px;padding:7px 13px;font-size:10px}
+.natal-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;align-items:center}
+.natal-actions .button{flex:1;min-width:180px}
+.natal-dismiss{flex:none;background:none;border:0;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--teal);cursor:pointer;padding:10px 6px;text-decoration:underline;text-underline-offset:3px}
+.natal-dismiss:hover{color:var(--earth)}
+/* ---------- Página da campanha (início / natal.html) ---------- */
+[hidden]{display:none !important}
+.camp-page{padding:0 0 84px;background:linear-gradient(180deg,#F2E8D8 0%,var(--paper) 340px)}
+.camp-topbar{width:min(1120px,calc(100% - 48px));margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 6px;flex-wrap:wrap}
+.camp-topbar .camp-brand img{width:170px;height:auto}
+.camp-home-link{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 18px;border-radius:40px;border:1px solid var(--teal);color:var(--teal);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:rgba(255,249,242,.7);transition:.2s ease}
+.camp-home-link:hover{background:var(--peach);color:var(--earth)}
+.camp-hero{width:min(1120px,calc(100% - 48px));margin:26px auto 0;background:linear-gradient(135deg,var(--teal-dark) 0%,var(--teal) 58%,#5A7A80 100%);color:var(--white);border-radius:26px;padding:clamp(34px,5vw,56px);position:relative;overflow:hidden;box-shadow:0 24px 48px rgba(52,78,83,.25)}
+.camp-hero::after{content:"";position:absolute;right:-46px;top:-46px;width:190px;height:190px;border-radius:50%;background:rgba(253,228,218,.22);pointer-events:none}
+.camp-hero h1{color:var(--white);font-size:clamp(40px,5.4vw,58px);line-height:1.05;margin:0}
+.camp-hero h1 em{color:var(--peach);font-weight:500}
+.camp-hero .natal-subtitle{font-size:20px}
+.camp-hero p.camp-lead{position:relative;z-index:1;margin:16px 0 0;max-width:560px;font-size:15.5px;line-height:1.75;color:#F3EAE0}
+.camp-grid{width:min(1120px,calc(100% - 48px));margin:26px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.camp-card{background:rgba(255,249,242,.78);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:28px 24px 26px;box-shadow:0 16px 32px rgba(107,78,61,.1);-webkit-backdrop-filter:blur(14px) saturate(125%);backdrop-filter:blur(14px) saturate(125%);display:flex;flex-direction:column}
+.camp-card h2{font-size:24px;line-height:1.2;text-align:center}
+.camp-card-tag{align-self:center;display:inline-flex;align-items:center;min-height:26px;padding:4px 13px;margin-bottom:12px;border:1px solid var(--line);border-radius:30px;background:var(--paper);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);white-space:nowrap}
+.camp-card p{font-size:14px;line-height:1.65}
+.camp-card .natal-wa{margin-top:auto;align-self:stretch;justify-content:center}
+.camp-card .camp-lead{margin:0 0 12px;text-align:center}
+.camp-card .camp-lead strong{color:var(--teal);font-size:15px}
+.camp-card .camp-desc{margin-bottom:16px;text-align:center}
+.camp-features{list-style:none;margin:2px 0 18px;padding:14px 2px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:9px;text-align:left;width:100%}
+.camp-features li{display:flex;align-items:baseline;gap:9px;font-size:13.5px;line-height:1.5}
+.camp-features li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal);flex:none;transform:translateY(-2px)}
+.gift-price-value--teal{background:linear-gradient(160deg,var(--teal) 0%,var(--teal-dark) 100%);color:#FDEFE8;border-color:rgba(253,228,218,.5);box-shadow:0 12px 26px rgba(52,78,83,.3),0 0 0 4px rgba(73,101,107,.14)}
+.camp-gift{background:linear-gradient(180deg,#FBE9DC 0%,var(--peach) 100%);border:2px solid #C9A44C;box-shadow:0 0 0 4px rgba(216,185,120,.28),0 20px 40px rgba(146,104,20,.22)}
+.camp-gift .camp-card-tag{border-color:rgba(201,164,76,.55);color:#3A4024;background:rgba(255,249,242,.75)}
+.camp-gift .camp-features{border-top-color:rgba(58,64,36,.2)}
+.camp-gift .camp-features li::before{background:#8A7A3A}
+.camp-gift .gift-note,.camp-gift .gift-meta{text-align:center}
+.camp-gift h2{color:#3A4024}
+.camp-foot{width:min(1120px,calc(100% - 48px));margin:30px auto 0;display:flex;justify-content:center}
+@media (max-width:860px){
+  .camp-grid{grid-template-columns:1fr}
+  .camp-card .natal-wa{align-self:stretch;justify-content:center}
+}
+
+@media (max-width:560px){
+  .natal-modal{padding:12px;align-items:flex-end}
+  .natal-dialog{border-radius:22px 22px 18px 18px;max-height:94vh}
+  .natal-dialog-top{padding:26px 22px 22px}
+  .natal-body{padding:20px 22px 24px}
+  .natal-actions .button{flex:1 1 100%}
+  .natal-dismiss{margin:0 auto}
+}
+
+/* ---------- Profissionais ---------- */
+.pro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,48px)}
+.pro-card{background:rgba(255,249,242,.85);border:1px solid rgba(255,255,255,.9);border-radius:22px;overflow:hidden;box-shadow:0 16px 32px rgba(107,78,61,.1);display:flex;flex-direction:column}
+.pro-photo{aspect-ratio:4/2.9;overflow:hidden}
+.pro-photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.pro-body{padding:28px clamp(22px,3vw,34px) 32px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pro-body h3{font-size:29px}
+.pro-role{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--earth)}
+.pro-body p{margin:0;font-size:14.5px}
+.pro-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pro-tags span{border:1px solid var(--line);border-radius:30px;padding:6px 13px;font-size:12px;background:var(--paper)}
+.pro-body .pro-actions{margin-top:auto;padding-top:14px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+
+/* ---------- Recursos / Galeria ---------- */
+.complementary{background:rgba(255,249,242,.85);border:1px solid rgba(255,255,255,.9);border-radius:22px;padding:38px clamp(22px,4vw,44px);box-shadow:0 16px 32px rgba(107,78,61,.1);text-align:center}
+.complementary h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px;margin-inline:auto;max-width:760px}
+.complementary>p{margin-left:auto !important;margin-right:auto !important}
+.chip-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.chip-row span{border:1px solid var(--line);background:var(--paper);border-radius:30px;padding:8px 15px;font-size:13px}
+.complementary .chip-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:940px;margin:22px auto 0;justify-content:center}
+.complementary .chip-row span{border:1px solid var(--serenity);display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 10px;line-height:1.35}
+.complementary .button-row{justify-content:center}
+.complementary .text-link{border-bottom-color:var(--serenity)}
+@media (max-width:860px){
+  .complementary .chip-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:380px){
+  .complementary .chip-row{grid-template-columns:1fr}
+}
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.photo-grid figure{margin:0;border-radius:16px;overflow:hidden;background:var(--white);box-shadow:0 12px 24px rgba(107,78,61,.12)}
+.photo-grid img{width:100%;aspect-ratio:3/3.4;object-fit:cover}
+.photo-grid figcaption{padding:12px 16px;font-size:13px;font-weight:600;color:var(--teal)}
+.photo-grid figure.photo-pair{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr}
+.photo-pair .pair-side{display:flex;flex-direction:column;min-width:0}
+.photo-pair .pair-side + .pair-side{border-left:2px solid var(--white)}
+.photo-pair .pair-side img{flex:1;min-height:0}
+.photo-pair .pair-side figcaption{padding:12px 14px}
+
+/* ---------- Clareza / FAQ ---------- */
+.clarity-band{background:#F2E8D8}
+.clarity-inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,60px);align-items:start}
+.clarity-inner h2{font-size:clamp(34px,4vw,46px);line-height:1.15}
+.clarity-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.clarity-grid article{background:var(--white);border-radius:16px;padding:24px}
+.clarity-grid b{font-family:var(--serif);color:var(--cocoa);font-size:17px}
+.clarity-grid h4{font-family:var(--serif);color:var(--teal);font-size:20px;margin:6px 0 6px;font-weight:600}
+.clarity-grid p{margin:0;font-size:13.5px}
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:820px}
+.faq-list details{background:rgba(255,249,242,.85);border:1px solid rgba(255,255,255,.9);border-radius:14px;padding:4px 24px}
+.faq-list summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-family:var(--serif);font-size:18.5px;font-weight:600;color:var(--teal);list-style:none;padding:10px 0}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";margin-left:auto;font-family:var(--sans);font-weight:400;color:var(--earth);font-size:22px}
+.faq-list details[open ] summary::after{content:"–"}
+.faq-list details p{margin:0 0 18px;font-size:14.5px;max-width:640px}
+
+/* ---------- Agendamento ---------- */
+.booking-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,60px);align-items:start}
+.booking-grid h2{font-size:clamp(34px,4vw,48px);line-height:1.14;margin-bottom:14px}
+.booking-form{background:rgba(255,249,242,.88);border:1px solid rgba(255,255,255,.9);border-radius:22px;padding:30px clamp(22px,3.5vw,36px);box-shadow:0 16px 32px rgba(107,78,61,.12)}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--earth);margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--white);
+  padding:12px 14px;font-family:var(--sans);font-size:15px;color:var(--body);
+}
+.field textarea{min-height:92px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.form-note{font-size:12.5px;color:var(--earth);margin-top:12px}
+.form-error{display:none;background:#F8E3DC;border:1px solid #D9A08D;color:#7A3B28;border-radius:12px;padding:12px 16px;font-size:13.5px;margin-bottom:16px}
+.form-error.show{display:block}
+
+/* ---------- Contato / rodapé ---------- */
+.contact-panel{background:var(--peach);border-radius:26px;padding:52px clamp(24px,5vw,60px);display:grid;grid-template-columns:1.1fr .9fr;gap:36px;box-shadow:0 24px 48px rgba(107,78,61,.13)}
+.contact-panel h2{font-size:clamp(34px,4.2vw,50px);line-height:1.14;margin-bottom:16px}
+.contact-lines{font-size:15px;line-height:1.9}
+.contact-side{display:flex;flex-direction:column;gap:8px;justify-content:center}
+.contact-side a.text-link{align-self:flex-start}
+.site-footer{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:30px max(24px,calc((100vw - 1120px)/2));border-top:1px solid rgba(107,78,61,.3);font-size:12.5px;color:var(--earth)}
+.site-footer .brand img{width:150px}
+.site-footer .footer-credit a{color:inherit;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
+.site-footer .footer-credit a:hover{opacity:.75}
+.floating-cta{
+  position:fixed;right:20px;bottom:20px;z-index:50;min-height:50px;
+  display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:40px;
+  background:var(--teal);color:var(--white);font-size:13px;font-weight:700;
+  box-shadow:0 16px 32px rgba(52,78,83,.35);transition:background .2s ease,transform .2s ease;
+}
+.floating-cta:hover{background:var(--teal-dark);transform:translateY(-2px)}
+
+/* ---------- Faixas escuras + marca d'água ---------- */
+.band-dark{position:relative;background:var(--teal-dark);color:#EDE5D8;overflow:hidden}
+.band-dark .section-wrap{position:relative;z-index:1}
+.band-dark h2,.band-dark h3{color:var(--white)}
+.band-dark .eyebrow{color:var(--sand)}
+.band-dark p{color:#E9E1D2}
+.band-dark .section-heading p{color:#E9E1D2}
+.band-dark .button-primary{background:var(--peach);color:var(--earth)}
+.band-dark .button-primary:hover{background:var(--white);color:var(--teal-dark)}
+.band-dark .button-primary::after{border-color:rgba(253,228,218,.55)}
+.band-dark .button-outline{border-color:var(--peach);color:var(--peach)}
+.band-dark .button-outline::after{border-color:rgba(253,228,218,.45)}
+.watermark{position:absolute;top:50%;right:-130px;transform:translateY(-50%);width:560px;height:560px;color:#FFFFFF;opacity:.07;pointer-events:none;z-index:0}
+.watermark.left{right:auto;left:-130px}
+.watermark-img{position:absolute;top:50%;right:-120px;transform:translateY(-50%);width:560px;height:auto;opacity:.08;pointer-events:none;z-index:0}
+.watermark-img.kath{right:auto;left:74%;top:58%;transform:translate(-50%,-50%);width:280px;max-width:24%;opacity:.1;z-index:0}
+.watermark-img.rituais-nova{left:auto;right:2.5%;top:30px;transform:none;width:200px;max-width:34%;opacity:.55;z-index:0}
+.band-dark .pro-card{color:var(--body)}
+.band-dark .pro-card h3{color:var(--teal)}
+.band-dark .pro-card p{color:var(--body)}
+.band-dark .pro-card .pro-role{color:var(--earth)}
+.band-dark .pro-card .pro-tags span{color:var(--body);background:var(--paper)}
+.band-dark .pro-card .text-link{color:var(--teal);border-color:var(--teal)}
+.band-dark .proposal{background:rgba(250,247,242,.03);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.band-dark .proposal h3{color:var(--white)}
+.band-dark .proposal .p-meta{color:var(--peach)}
+.band-dark .proposal .p-price{color:var(--sand)}
+.band-dark .proposal p{color:#E9E1D2}
+.band-dark .spa-extra{color:var(--sand)}
+.band-dark .spa-extra strong{color:var(--white)}
+.band-dark .booking-form{color:var(--body)}
+.band-dark .booking-form p{color:var(--earth)}
+.band-dark .ritual-detail-panel h3{color:var(--teal)}
+.band-dark .ritual-detail-panel p{color:var(--body)}
+.band-dark .ritual-detail-panel .eyebrow{color:var(--earth)}
+.band-dark .ritual-detail-panel .ritual-detail-note{color:var(--earth)}
+
+/* ---------- Letreiro corrido ---------- */
+.marquee{background:var(--peach);border-top:1px solid var(--peach-deep);border-bottom:1px solid var(--peach-deep);overflow:hidden;padding:13px 0}
+.marquee-track{display:flex;width:max-content;animation:marquee-scroll 36s linear infinite}
+.marquee-track span{font-family:var(--sans);font-style:normal;font-size:12px;font-weight:300;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);white-space:nowrap;padding-right:.4em}
+@keyframes marquee-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- Avaliações Google ---------- */
+.reviews-band{background:#FBEADD}
+.reviews-head{max-width:720px;margin:0 auto 44px;text-align:center}
+.reviews-head h2{font-size:clamp(36px,4.4vw,52px);line-height:1.12}
+.rating-summary{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px}
+.rating-number{font-family:var(--serif);font-size:34px;font-weight:700;color:var(--teal);line-height:1}
+.stars{color:#FBBC04;font-size:17px;letter-spacing:3px;line-height:1}
+.rating-count{font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--earth)}
+.reviews-carousel{max-width:720px;margin:0 auto}
+.reviews-stage{display:grid}
+.review-slide{grid-area:1/1;opacity:0;visibility:hidden;transform:translateX(28px);transition:opacity .65s ease,transform .65s ease,visibility 0s linear .65s;pointer-events:none}
+.review-slide.is-active{opacity:1;visibility:visible;transform:translateX(0);transition:opacity .65s ease,transform .65s ease;pointer-events:auto;position:relative;z-index:1}
+.review-card{height:100%;background:#FFFFFF;border:1px solid #E9E2D8;border-radius:20px;padding:clamp(30px,5vw,46px) clamp(24px,5vw,52px);box-shadow:0 18px 40px rgba(107,78,61,.12);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.review-card header{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:14px}
+.review-avatar{flex:none;width:56px;height:56px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#FFFFFF;font-weight:700;font-size:22px;font-family:var(--sans)}
+.review-id{display:flex;flex-direction:column;align-items:center;line-height:1.4;min-width:0}
+.review-id strong{font-size:17px;color:#202124;font-weight:700}
+.review-id span{font-size:12.5px;color:#80868B}
+.google-mark{font-weight:700;font-size:16px;letter-spacing:-.02em}
+.google-mark .g-blue{color:#4285F4}.google-mark .g-red{color:#EA4335}.google-mark .g-yellow{color:#FBBC05}.google-mark .g-green{color:#34A853}
+.review-card .stars{font-size:17px}
+.review-card p{margin:14px auto 0;font-size:16.5px;line-height:1.75;color:#3C4043;max-width:560px}
+.reviews-controls{display:flex;align-items:center;justify-content:center;gap:20px;margin-top:28px}
+.review-arrow{width:46px;height:46px;flex:none;border-radius:50%;border:1px solid var(--line);background:#FFFFFF;color:var(--teal);font-size:19px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:.2s ease;font-family:var(--sans);box-shadow:0 8px 20px rgba(107,78,61,.1)}
+.review-arrow:hover{background:var(--peach);color:var(--earth)}
+.reviews-dots{display:flex;align-items:center;gap:9px}
+.review-dot{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:#DCC9B4;cursor:pointer;transition:.3s ease}
+.review-dot:hover{background:var(--sand)}
+.review-dot.is-active{background:var(--teal);transform:scale(1.3)}
+.reviews-link-row{text-align:center;margin-top:30px}
+@media (max-width:1020px){
+  .watermark{width:420px;height:420px}
+  .watermark-img{width:430px}
+  .watermark-img.kath{width:240px;max-width:26%}
+  .watermark-img.rituais-nova{width:170px}
+}
+@media (max-width:640px){
+  .review-card p{font-size:15.5px}
+  .reviews-controls{gap:14px}
+  .watermark{width:320px;height:320px;right:-110px}
+  .watermark.left{left:-110px}
+  .watermark-img{width:320px;right:-100px}
+  .watermark-img.kath{left:50%;top:66%;width:210px;max-width:52%;opacity:.09}
+  .watermark-img.rituais-nova{width:118px;top:18px;right:14px;opacity:.45}
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:1100px){
+  .ritual-slide:not(.is-active) .ritual-slide-content strong{font-size:14px}
+}
+@media (max-width:1020px){
+  .ritual-slide{height:440px}
+  .photo-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  section{padding:62px 0}
+  .menu-toggle{display:inline-flex}
+  .main-nav{
+    display:none;position:absolute;top:calc(100% + 8px);left:16px;right:16px;flex-direction:column;align-items:stretch;gap:4px;
+    background:var(--white);border:1px solid var(--line);border-radius:18px;padding:14px;
+    box-shadow:0 24px 48px rgba(107,78,61,.2);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{min-height:46px;padding:10px 14px;font-size:14px}
+  .main-nav a.nav-cta{margin:6px 0 0;justify-content:center}
+  .gift-egg{margin:8px auto 2px}
+  .hero{grid-template-columns:1fr;padding-top:64px;padding-bottom:72px;gap:40px}
+  .hero-photo{width:min(78%,280px)}
+  .floating-note{width:96px;height:96px;font-size:13px;right:0}
+  .plans-grid,.pro-grid,.clarity-inner,.booking-grid,.contact-panel,.spa-layout,.ritual-detail-panel{grid-template-columns:1fr}
+  .ritual-carousel{flex-direction:column}
+  .ritual-slide{flex:none;width:100%;height:210px;border-radius:22px}
+  .ritual-slide.is-active{flex:none;height:330px}
+  .ritual-slide img.ritual-slide-image--drenagem{height:60%;object-position:50% 25%}
+  .ritual-slide:not(.is-active) img.ritual-slide-image--drenagem{height:78%}
+  .ritual-slide-content strong{font-size:21px}
+  .ritual-slide:not(.is-active) .ritual-slide-content strong{font-size:21px}
+  .spa-art{width:100%}
+  .proposal-list{grid-template-rows:none;grid-auto-rows:1fr}
+  .plan-facts,.clarity-grid{grid-template-columns:1fr 1fr}
+  .site-footer{justify-content:center;text-align:center}
+}
+@media (max-width:520px){
+  .plan-facts,.clarity-grid{grid-template-columns:1fr}
+  .photo-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .hero h1{font-size:38px}
+  .floating-cta{right:14px;bottom:14px;padding:12px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+  .marquee-track{animation:none}
+  .hero-plant,.hero-leaf{animation:none}
+}
+
+/* ---------- Refinamento responsivo e de alinhamento Yalu v4 ---------- */
+:root{
+  --content-max:1120px;
+  --page-gutter:clamp(18px,4vw,48px);
+  --section-space:clamp(64px,8vw,104px);
+}
+html{scroll-padding-top:96px;overflow-x:clip}
+body{overflow-x:clip}
+.section-wrap,.camp-foot{width:min(var(--content-max),calc(100% - var(--page-gutter)*2))}
+section{padding-block:var(--section-space)}
+.section-heading,.rituals-heading{margin-inline:auto}
+.section-heading>p,.rituals-heading>p{max-width:660px}
+.button-row{row-gap:14px}
+.button{white-space:normal;text-align:center}
+:where(a,button,input,select,textarea):focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+
+/* Navegação compacta antes de o cabeçalho perder espaço. */
+@media (max-width:980px){
+  .site-header{min-height:82px;padding:10px var(--page-gutter);gap:14px}
+  .brand img{width:clamp(158px,24vw,205px)}
+  .menu-toggle{display:inline-flex;flex:none}
+  .main-nav{
+    display:none;position:absolute;top:calc(100% + 8px);left:var(--page-gutter);right:var(--page-gutter);
+    flex-direction:column;align-items:stretch;gap:4px;padding:14px;
+    background:rgba(255,249,242,.98);border:1px solid var(--line);border-radius:18px;
+    box-shadow:0 24px 48px rgba(107,78,61,.18);max-height:calc(100dvh - 110px);overflow-y:auto;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{min-height:46px;padding:10px 14px;font-size:12px;letter-spacing:.1em}
+  .main-nav a.nav-cta{margin:6px 0 0;justify-content:center}
+  .gift-egg{margin:0 0 0 auto;flex:none}
+}
+
+/* Notebook e tablet em paisagem: carrossel horizontal, sem esmagar os cards. */
+@media (min-width:861px) and (max-width:1100px){
+  .site-header{padding-inline:clamp(20px,3vw,34px)}
+  .hero{width:min(100% - 64px,1100px);grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);gap:38px}
+  .hero h1{font-size:clamp(38px,4.2vw,48px)}
+  .ritual-carousel{
+    display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    padding:4px 2px 18px;scroll-snap-type:x mandatory;scroll-padding-inline:2px;
+    scrollbar-width:thin;overscroll-behavior-inline:contain;
+  }
+  .ritual-slide,.ritual-slide.is-active{flex:0 0 clamp(230px,29vw,300px);height:430px;scroll-snap-align:start}
+  .ritual-slide.is-active .ritual-slide-content{transform:translateY(-6px)}
+  .ritual-slide-content{inset:auto 12px 12px;padding:16px}
+  .ritual-slide-description{max-width:100%}
+  .photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .complementary .chip-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* Tablet em retrato: grade equilibrada para evitar uma página excessivamente longa. */
+@media (min-width:600px) and (max-width:860px){
+  .section-wrap{width:calc(100% - 56px)}
+  .hero{width:calc(100% - 56px);padding-top:58px;padding-bottom:64px;gap:28px}
+  .hero-visual{min-height:360px}
+  .hero-photo{width:min(72%,290px)}
+  .floating-note{right:7%;bottom:4%}
+  .ritual-carousel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;overflow:visible}
+  .ritual-slide,.ritual-slide.is-active{width:100%;height:270px;min-height:0;border-radius:180px 180px 18px 18px}
+  .ritual-slide.is-active{grid-column:1/-1;height:350px}
+  .ritual-slide-content{inset:auto 12px 12px;padding:16px}
+  .ritual-slide-content strong,.ritual-slide:not(.is-active) .ritual-slide-content strong{font-size:clamp(18px,2.5vw,22px)}
+  .ritual-description{font-size:13px}
+  .plans-grid,.pro-grid,.clarity-inner,.booking-grid,.contact-panel,.spa-layout,.ritual-detail-panel{gap:24px}
+  .plans-grid{grid-template-columns:1fr 1fr}
+  .pro-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .clarity-inner{grid-template-columns:1fr}
+  .photo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .complementary .chip-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .site-footer{gap:20px}
+}
+
+/* Celular: coluna única, margens e controles consistentes. */
+@media (max-width:599px){
+  :root{--page-gutter:18px;--section-space:58px}
+  html{scroll-padding-top:82px}
+  .site-header{min-height:72px;padding:9px 18px;gap:10px}
+  .brand img{width:clamp(145px,43vw,184px)}
+  .menu-toggle{width:42px;height:42px}
+  .gift-egg{width:32px;height:32px}
+  .section-wrap{width:calc(100% - 36px)}
+  .hero{width:calc(100% - 36px);padding-top:48px;padding-bottom:54px;gap:28px}
+  .hero h1{font-size:clamp(35px,9vw,42px);line-height:1.08}
+  .hero .lead{font-size:14.5px;line-height:1.75}
+  .hero .button-row{margin-top:24px;gap:12px}
+  .hero .button-row .button{flex:1 1 100%;width:100%}
+  .hero-visual{min-height:300px}
+  .hero-photo{width:min(72%,250px)}
+  .hero-visual::before{width:min(80%,275px)}
+  .floating-note{width:82px;height:82px;font-size:11.5px;right:0;bottom:2%}
+  .hero-bottom{justify-content:center;text-align:center;gap:10px 16px;font-size:9px}
+  .section-heading{margin-bottom:30px}
+  .section-heading h2,.rituals-heading h2{font-size:clamp(32px,8vw,40px)}
+  .ritual-carousel{display:flex;flex-direction:column;gap:14px;margin-top:28px}
+  .ritual-slide,.ritual-slide.is-active{width:100%;height:220px;min-height:220px;border-radius:22px}
+  .ritual-slide.is-active{height:310px;min-height:310px}
+  .ritual-slide-content{inset:auto 10px 10px;padding:14px 14px}
+  .ritual-slide-content strong,.ritual-slide:not(.is-active) .ritual-slide-content strong{font-size:20px}
+  .ritual-slide-content .eyebrow{font-size:8px}
+  .ritual-description{font-size:12px;line-height:1.5}
+  .ritual-detail-panel{padding:22px 18px;gap:18px}
+  .plans-grid,.pro-grid,.clarity-inner,.booking-grid,.contact-panel,.spa-layout,.ritual-detail-panel{grid-template-columns:1fr}
+  .plans-grid{gap:24px}
+  .plan-facts,.clarity-grid{grid-template-columns:1fr}
+  .proposal{padding:18px}
+  .pro-grid{gap:18px}
+  .pro-body{padding:22px 20px 24px}
+  .pro-body h3{font-size:26px}
+  .complementary{padding:28px 18px}
+  .complementary .chip-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .photo-grid figure.photo-pair{grid-column:1/-1}
+  .photo-grid figcaption{padding:10px 11px;font-size:12px}
+  .catalog-modal{padding:10px}
+  .catalog-dialog{max-height:94dvh;border-radius:18px}
+  .catalog-dialog-head{padding:22px 18px 16px}
+  .catalog-dialog-body{padding:18px 16px 24px}
+  .price-list li{gap:10px;align-items:flex-start}
+  .price-list .p-name,.price-list .p-value{font-size:13px}
+  .button-row .button{flex:1 1 auto}
+  .floating-cta{right:12px;bottom:12px;max-width:calc(100vw - 24px)}
+}
+
+@media (max-width:380px){
+  .brand img{width:138px}
+  .site-header{padding-inline:14px;gap:8px}
+  .section-wrap,.hero{width:calc(100% - 28px)}
+  .hero h1{font-size:34px}
+  .hero-visual{min-height:270px}
+  .ritual-slide,.ritual-slide.is-active{height:205px;min-height:205px}
+  .ritual-slide.is-active{height:295px;min-height:295px}
+  .complementary .chip-row{grid-template-columns:1fr}
+  .photo-grid{gap:8px}
+  .button{padding-inline:16px;font-size:10px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .ritual-carousel{scroll-behavior:auto}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="yalu-y" viewBox="0 0 240 240">
+      <path d="M55 92 v46 a65 56 0 0 0 130 0 V92" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+      <path d="M76 28 L120 94 L120 170" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M120 94 C136 72 148 56 166 42" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+      <path d="M166 42 C156 20 164 4 188 0 C196 20 184 38 166 42 Z" fill="currentColor"/>
+      <path d="M172 58 C188 42 208 42 220 54 C210 72 188 74 172 58 Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Yalu Brasil — home">
+    <img src="assets/logo-wide.png" alt="Yalu Brasil — Beleza, bem-estar, autocuidado" />
+  </a>
+  <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+  <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+    <a href="#rituais">Rituais</a>
+    <a href="#planos">Planos</a>
+    <a href="#catalogo" data-open-catalog>Catálogo</a>
+    <a href="#profissionais">Idealizadoras</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#contato">Contato</a>
+    <a class="nav-cta" href="#agendar">Agendar</a>
+    <button class="gift-egg" type="button" data-open-natal aria-label="Um presente para você: ver o Gift Card de Natal" title="Um presente para você">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="4" rx=".6"/><path d="M5.2 12v7.3A1.7 1.7 0 0 0 6.9 21h10.2a1.7 1.7 0 0 0 1.7-1.7V12"/><path d="M12 8v13"/><path d="M12 8C7.8 8 6.6 3.6 9.2 2.9 11 2.4 12 4.9 12 8z"/><path d="M12 8c4.2 0 5.4-4.4 2.8-5.1C13 2.4 12 4.9 12 8z"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="view-home">
+  <!-- HERO -->
+  <section class="hero section-wrap" id="home">
+    <div class="hero-copy">
+      <span class="eyebrow">Yalu Brasil · mini spa urbano</span>
+      <h1>Um tempo para <em>cuidar</em> de você.</h1>
+      <p class="lead">Mini spa urbano no Bom Fim, em Porto Alegre: beleza, equilíbrio e autocuidado, com atendimento humanizado do primeiro contato ao pós-sessão.</p>
+      <div class="button-row">
+        <a class="button button-primary" href="#rituais">Conheça os rituais <span>↗</span></a>
+        <button class="button button-outline" type="button" data-open-catalog>Consultar o catálogo</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo">
+        <svg viewBox="0 0 400 440" role="img" aria-label="Ilustração abstrata de arcos em verde-petróleo, areia e pêssego, no estilo da Yalu">
+          <rect width="400" height="440" fill="#F4E9D6"/>
+          <path d="M58 440 V196 A142 142 0 0 1 342 196 V440 Z" fill="#49656B"/>
+          <path d="M104 440 V212 A96 96 0 0 1 296 212 V440 Z" fill="#E6CBAA"/>
+          <path d="M146 440 V228 A54 54 0 0 1 254 228 V440 Z" fill="#FDE4DA"/>
+          <circle cx="200" cy="118" r="26" fill="#F6CDB9"/>
+          <g class="hero-plant">
+            <path d="M200 440 V286" stroke="#49656B" stroke-width="4" stroke-linecap="round"/>
+            <path class="hero-leaf hero-leaf--l" d="M200 356 C168 348 150 326 152 298 C180 302 196 324 200 356Z" fill="#49656B"/>
+            <path class="hero-leaf hero-leaf--r" d="M200 322 C230 314 248 292 246 264 C218 268 202 290 200 322Z" fill="#6E8F96"/>
+          </g>
+          <circle cx="88" cy="392" r="12" fill="#F6CDB9"/>
+          <circle cx="318" cy="356" r="9" fill="#E6CBAA"/>
+        </svg>
+      </div>
+      <div class="floating-note">Corpo,<br />pele,<br />equilíbrio.</div>
+    </div>
+    <div class="hero-bottom">
+      <span>Beleza · Bem-estar · Autocuidado</span>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Ventosaterapia • Pedras vulcânicas • Ultrassom • Esfoliação • Pump • Bambuterapia • Rolo turbo • Manta térmica • Dermocosméticos termoativos • Escalda-pés • Blindagem • Banho de gel • Decoração • Francesinha •&nbsp;</span>
+      <span>Ventosaterapia • Pedras vulcânicas • Ultrassom • Esfoliação • Pump • Bambuterapia • Rolo turbo • Manta térmica • Dermocosméticos termoativos • Escalda-pés • Blindagem • Banho de gel • Decoração • Francesinha •&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- RITUAIS -->
+  <section class="band-dark" id="rituais" style="padding-top:56px">
+    <img class="watermark-img rituais-nova" src="assets/yalu-marca-nova.png" alt="" aria-hidden="true" />
+    <div class="section-wrap">
+    <div class="section-heading">
+      <span class="eyebrow">Rituais Yalu</span>
+      <h2>Rituais de Cuidado</h2>
+      <p>Toque em um card para ver duração, valor e detalhes de cada ritual. A indicação ideal para você é sempre confirmada na avaliação.</p>
+    </div>
+
+    <div class="ritual-carousel" role="group" aria-label="Procedimentos Yalu — selecione para ver detalhes">
+      <button class="ritual-slide is-active" type="button" aria-pressed="true"
+        data-name="Drenagem linfática manual"
+        data-category="Cuidado corporal · Hayane Miranda"
+        data-description="Manobras suaves, lentas e ritmadas pelo método Renata França, direcionadas ao estímulo do fluxo linfático e ao manejo de edemas. A drenagem auxilia no transporte de líquidos — ela não queima gordura nem substitui hábitos de saúde."
+        data-duration="50 a 75 min na maca"
+        data-price="R$ 200 · sessão avulsa"
+        data-note="A indicação do cuidado ideal para você é confirmada na avaliação com a Hayane, antes da sessão.">
+        <img class="ritual-slide-image" src="assets/ritual-drenagem-card.jpg" width="1086" height="1448" alt="Pernas e pés com esmalte branco sobre a toalha, emoldurados em arco, em atendimento de drenagem linfática" />
+        <span class="ritual-slide-shade"></span>
+        <span class="ritual-slide-content">
+          <span class="eyebrow">Cuidado corporal</span>
+          <strong>Drenagem linfática manual</strong>
+          <span class="ritual-description">Método Renata França, com manobras suaves e ritmadas para o manejo de edemas e a sensação de leveza.</span>
+          <span class="ritual-action">Ver detalhes ↓</span>
+        </span>
+      </button>
+
+      <button class="ritual-slide" type="button" aria-pressed="false"
+        data-name="Massoterapia terapêutica"
+        data-category="Terapia manual · Hayane Miranda"
+        data-description="Atendimento terapêutico e individualizado: a Hayane identifica os pontos de tensão e trabalha com a técnica indicada, com encerramento em pedras vulcânicas aquecidas ou ventosaterapia, conforme o caso."
+        data-duration="45 min a 1h"
+        data-price="R$ 200 · sessão avulsa"
+        data-note="O formato e as regiões trabalhadas são combinados com você antes do atendimento. Em planos de tratamento, o valor por sessão pode chegar a R$ 135.">
+        <img class="ritual-slide-image" src="assets/ritual-massoterapia.jpg" alt="Bisnaga de creme de massagem corporal Renata França Spa e pedra verde ao lado da perna da cliente sobre a toalha" loading="lazy" />
+        <span class="ritual-slide-shade"></span>
+        <span class="ritual-slide-content">
+          <span class="eyebrow">Terapia manual</span>
+          <strong>Massoterapia terapêutica</strong>
+          <span class="ritual-description">Cuidado individualizado para tensões musculares, com atenção às necessidades de cada pessoa.</span>
+          <span class="ritual-action">Ver detalhes ↓</span>
+        </span>
+      </button>
+
+      <button class="ritual-slide" type="button" aria-pressed="false"
+        data-name="Liberação miofascial"
+        data-category="Movimento e conforto · Hayane Miranda"
+        data-description="Abordagem manual voltada ao cuidado das tensões e à mobilidade dos tecidos. Pode ser associada à ventosaterapia ou às pedras vulcânicas aquecidas, sem custo adicional, conforme avaliação."
+        data-duration="45 a 60 min"
+        data-price="R$ 200 · sessão avulsa"
+        data-note="Em planos de tratamento, as sessões de massoterapia podem chegar a R$ 135 por sessão.">
+        <img class="ritual-slide-image" src="assets/ritual-miofascial.jpg" alt="Ferramenta dourada de liberação miofascial e potinho em formato de coração com creme sobre bandeja de madeira na maca" loading="lazy" />
+        <span class="ritual-slide-shade"></span>
+        <span class="ritual-slide-content">
+          <span class="eyebrow">Movimento e conforto</span>
+          <strong>Liberação miofascial</strong>
+          <span class="ritual-description">Abordagem manual para o cuidado das tensões e da mobilidade dos tecidos.</span>
+          <span class="ritual-action">Ver detalhes ↓</span>
+        </span>
+      </button>
+
+      <button class="ritual-slide" type="button" aria-pressed="false"
+        data-name="FLOW — drenagem + liberação miofascial"
+        data-category="Experiência completa · Hayane Miranda"
+        data-description="A sessão completa da Yalu: drenagem linfática e liberação miofascial na mesma experiência, para quem busca leveza e alívio de tensões em um único momento."
+        data-duration="1h15"
+        data-price="R$ 200 · sessão avulsa"
+        data-note="É comum sentir leveza progressiva após a sessão; nas primeiras 24h a 48h pode haver sonolência ou leve desconforto muscular, parte do processo de reequilíbrio.">
+        <img class="ritual-slide-image" src="assets/ritual-flow.jpg" alt="Cliente deitada de olhos fechados com touca durante atendimento facial da Hayane, com as mãos da terapeuta no rosto" loading="lazy" />
+        <span class="ritual-slide-shade"></span>
+        <span class="ritual-slide-content">
+          <span class="eyebrow">Experiência completa</span>
+          <strong>FLOW</strong>
+          <span class="ritual-description">Drenagem e liberação miofascial em uma única sessão.</span>
+          <span class="ritual-action">Ver detalhes ↓</span>
+        </span>
+      </button>
+
+      <button class="ritual-slide" type="button" aria-pressed="false"
+        data-name="Skincare"
+        data-category="Cuidado com a pele · Hayane Miranda"
+        data-description="Experiências faciais para diferentes momentos da pele: Skincare Basic, Skincare Premium (com alta frequência) e cuidado para acne ativa. A limpeza de pele tem primeira experiência com avaliação e ajuste de homecare."
+        data-duration="45 min a 1h20, conforme a opção"
+        data-price="A partir de R$ 145"
+        data-note="Limpeza de pele — primeira experiência: R$ 145 · com extração: R$ 200 · Skincare Basic: R$ 149 · Premium: R$ 247 · Acne ativa: a partir de R$ 189, mediante avaliação.">
+        <img class="ritual-slide-image" src="assets/ritual-skincare.jpg" alt="Etapa de cuidado facial com vapor" loading="lazy" />
+        <span class="ritual-slide-shade"></span>
+        <span class="ritual-slide-content">
+          <span class="eyebrow">Cuidado com a pele</span>
+          <strong>Skincare</strong>
+          <span class="ritual-description">Opções Basic, Premium e para acne ativa. A indicação é definida após avaliação da sua pele.</span>
+          <span class="ritual-action">Ver detalhes ↓</span>
+        </span>
+      </button>
+    </div>
+
+    <div class="ritual-detail-panel" aria-live="polite" aria-label="Detalhes do procedimento selecionado">
+      <div>
+        <span class="eyebrow" id="rd-category">Cuidado corporal · Hayane Miranda</span>
+        <h3 id="rd-name">Drenagem linfática manual</h3>
+        <p id="rd-description" style="margin:0">Manobras suaves, lentas e ritmadas pelo método Renata França, direcionadas ao estímulo do fluxo linfático e ao manejo de edemas. A drenagem auxilia no transporte de líquidos — ela não queima gordura nem substitui hábitos de saúde.</p>
+        <p class="ritual-detail-note" id="rd-note">A indicação do cuidado ideal para você é confirmada na avaliação com a Hayane, antes da sessão.</p>
+      </div>
+      <div class="ritual-detail-meta">
+        <div class="meta-row">
+          <div><span>Duração</span><strong id="rd-duration">50 a 75 min na maca</strong></div>
+          <div><span>Valor</span><strong id="rd-price">R$ 200 · sessão avulsa</strong></div>
+        </div>
+        <a class="button button-primary" id="rd-cta" href="https://wa.me/5551989286682" target="_blank" rel="noopener noreferrer">Agendar este cuidado <span>↗</span></a>
+      </div>
+    </div>
+    <p class="carousel-hint">Escolha um arco para ver informações, duração e valor de cada ritual.</p>
+    </div>
+  </section>
+
+  <!-- SPA DOS PÉS -->
+  <section class="band-dark" id="spa-pes">
+    <img class="watermark-img kath" src="assets/kath-logo.png" alt="" aria-hidden="true" />
+    <div class="section-wrap">
+    <div class="spa-layout">
+      <div class="spa-art">
+        <div class="spa-media" data-spa-media role="button" tabindex="0" aria-pressed="false" aria-label="Ver o vídeo do Spa dos Pés">
+          <video class="spa-media-video" src="assets/spa-dos-pes-video.mp4" poster="assets/spa-dos-pes-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+          <img class="spa-media-img" src="assets/spa-dos-pes.png" width="992" height="1416" alt="Arte do Spa dos Pés Yalu: cesta de produtos, vela e o cuidado completo, da higienização à esmaltação — higienização, esfoliação, escalda-pés, cutilagem, hidratação e esmaltação" loading="lazy" />
+          <span class="spa-media-hint" aria-hidden="true">▶ Ver o vídeo</span>
+        </div>
+        <p class="spa-media-caption">Passe o mouse ou clique na imagem para ver o vídeo do Spa dos Pés — ele fica em loop, sem som, atrás da arte.</p>
+      </div>
+      <div class="spa-copy">
+        <span class="eyebrow">Um ritual de ponta a ponta · com Kathlyn Carvalho</span>
+        <h2>Spa dos Pés</h2>
+        <p style="margin:0">Um ritual completo de cuidado dos pés, em três propostas que variam em etapas e acabamentos. Escolha a sua:</p>
+        <div class="proposal-list">
+          <a class="proposal" href="https://wa.me/5551995266593?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Yalu%20e%20quero%20o%20Spa%20dos%20P%C3%A9s%20(Cuidados)" target="_blank" rel="noopener noreferrer" aria-label="Agendar Spa dos Pés — Cuidados pelo WhatsApp da Kathlyn">
+            <div class="proposal-head">
+              <div class="proposal-name"><h3>Cuidados</h3><span class="p-meta">Proposta 1 · ± 40 min</span></div>
+              <span class="p-price">R$ 129</span>
+            </div>
+            <p>Higienização, emoliência, cuidado e nivelamento das unhas, remoção de calosidades, esfoliação seca e úmida, lixamento, hidratação com blend e descompressão.</p>
+          </a>
+          <a class="proposal" href="https://wa.me/5551995266593?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Yalu%20e%20quero%20o%20Spa%20dos%20P%C3%A9s%20(Cuidados%20%2B%20acabamento)" target="_blank" rel="noopener noreferrer" aria-label="Agendar Spa dos Pés — Cuidados + acabamento pelo WhatsApp da Kathlyn">
+            <div class="proposal-head">
+              <div class="proposal-name"><h3>Cuidados + acabamento</h3><span class="p-meta">Proposta 2 · 1h a 1h15</span></div>
+              <span class="p-price">R$ 169</span>
+            </div>
+            <p>Tudo da Proposta 1, mais cutilagem e base com acabamento brilhante ou fosco.</p>
+          </a>
+          <a class="proposal" href="https://wa.me/5551995266593?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Yalu%20e%20quero%20o%20Spa%20dos%20P%C3%A9s%20(Ritual%20completo)" target="_blank" rel="noopener noreferrer" aria-label="Agendar Spa dos Pés — Ritual completo pelo WhatsApp da Kathlyn">
+            <div class="proposal-head">
+              <div class="proposal-name"><h3>Ritual completo</h3><span class="p-meta">Proposta 3 · 1h15 a 1h30</span></div>
+              <span class="p-price">a partir de R$ 189</span>
+            </div>
+            <p>Tudo da Proposta 2, mais esmaltação tradicional ou em gel.</p>
+          </a>
+        </div>
+        <p class="spa-extra">Escalda-pés: adicional de <strong>R$ 35</strong> em qualquer proposta. O agendamento do Spa dos Pés é feito direto com a Kathlyn.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="https://wa.me/5551995266593?text=Ol%C3%A1%2C%20Kathlyn!%20Vim%20pelo%20site%20da%20Yalu%20Brasil%20e%20quero%20agendar%20o%20Spa%20dos%20P%C3%A9s." target="_blank" rel="noopener noreferrer">Agendar com a Kathlyn <span>↗</span></a>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Ventosaterapia • Pedras vulcânicas • Ultrassom • Esfoliação • Pump • Bambuterapia • Rolo turbo • Manta térmica • Dermocosméticos termoativos • Escalda-pés • Blindagem • Banho de gel • Decoração • Francesinha •&nbsp;</span>
+      <span>Ventosaterapia • Pedras vulcânicas • Ultrassom • Esfoliação • Pump • Bambuterapia • Rolo turbo • Manta térmica • Dermocosméticos termoativos • Escalda-pés • Blindagem • Banho de gel • Decoração • Francesinha •&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- PLANOS -->
+  <section class="plans-band" id="planos">
+    <div class="section-wrap plans-grid">
+      <div>
+        <span class="eyebrow">Cuidado contínuo</span>
+        <h2>Planos de <em>tratamento</em>, desenhados para você.</h2>
+        <p>Um cuidado pontual alivia o momento; um plano acompanha o seu processo. Depois da avaliação, a Hayane monta um plano com o número de sessões e as técnicas adequadas ao seu objetivo — drenagem, massoterapia, skincare ou combinação entre eles.</p>
+        <p>Você pode começar por uma sessão avulsa e, depois da avaliação, aderir a um plano desenhado para o seu objetivo e o seu ritmo de cuidado.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="https://wa.me/5551989286682?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Yalu%20Brasil%20e%20quero%20conhecer%20os%20planos%20de%20tratamento." target="_blank" rel="noopener noreferrer">Conhecer os planos <span>↗</span></a>
+        </div>
+      </div>
+      <div class="plan-facts">
+        <article class="plan-fact"><b>a partir de R$ 459</b><p>Planos de tratamento para diferentes objetivos e ritmos de cuidado.</p></article>
+        <article class="plan-fact"><b>até R$ 135/sessão</b><p>Em planos de massoterapia, o valor por sessão pode chegar a R$ 135, conforme o plano.</p></article>
+        <article class="plan-fact"><b>90 a 120 dias</b><p>Validade dos planos, com possibilidade de congelamento por férias, viagem ou saúde, avisando antes.</p></article>
+        <article class="plan-fact"><b>avaliação individual</b><p>Cada plano é montado depois da avaliação, com o número de sessões e as técnicas adequadas ao seu objetivo.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO (modal) -->
+  <div class="catalog-modal" id="catalogo" role="dialog" aria-modal="true" aria-labelledby="catalogo-titulo" hidden>
+    <div class="catalog-backdrop" data-close-catalog></div>
+    <div class="catalog-dialog">
+      <div class="catalog-dialog-head">
+        <div>
+          <span class="eyebrow">Catálogo completo · tabela de consulta</span>
+          <h2 id="catalogo-titulo">Todos os cuidados, com valores.</h2>
+          <p>Transparência desde o primeiro contato: estes são os serviços e valores atuais da Yalu. A indicação do que faz sentido para você acontece na avaliação.</p>
+        </div>
+        <button class="catalog-close" type="button" data-close-catalog aria-label="Fechar catálogo">✕</button>
+      </div>
+      <div class="catalog-dialog-body">
+    <div class="catalog-grid">
+      <article class="catalog-card" id="catalogo-corpo">
+        <span class="eyebrow">Com Hayane Miranda</span>
+        <h3>Corpo, rosto &amp; bem-estar</h3>
+        <p class="cat-sub">Drenagem, massoterapia, estética corporal e skincare.</p>
+        <ul class="price-list">
+          <li><span class="p-name">Drenagem linfática manual<small>Método Renata França · 50 a 75 min</small></span><span class="p-value">R$ 200</span></li>
+          <li><span class="p-name">Massoterapia terapêutica<small>Formato focado (craniocervical, ombros e costas) ou completa, até 3 regiões · 45 min a 1h</small></span><span class="p-value">R$ 200</span></li>
+          <li><span class="p-name">Massagem desportiva<small>Com avaliação e anamnese · 45 a 60 min</small></span><span class="p-value">R$ 200</span></li>
+          <li><span class="p-name">FLOW<small>Drenagem + liberação miofascial · 1h15</small></span><span class="p-value">R$ 200</span></li>
+          <li><span class="p-name">RF Experience<small>50 min</small></span><span class="p-value">R$ 189</span></li>
+          <li><span class="p-name">Sunglow</span><span class="p-value">R$ 199 no Pix · R$ 210 no cartão</span></li>
+          <li><span class="p-name">Limpeza de pele — primeira experiência<small>Com avaliação e ajuste de homecare</small></span><span class="p-value">R$ 145</span></li>
+          <li><span class="p-name">Limpeza de pele com extração<small>Conforme avaliação</small></span><span class="p-value">R$ 200</span></li>
+          <li><span class="p-name">Skincare Basic<small>45 min a 1h</small></span><span class="p-value">R$ 149</span></li>
+          <li><span class="p-name">Skincare Premium<small>Com alta frequência · 1h a 1h20</small></span><span class="p-value">R$ 247</span></li>
+          <li><span class="p-name">Skincare para acne ativa<small>Mediante avaliação</small></span><span class="p-value">a partir de R$ 189</span></li>
+          <li><span class="p-name">Drenagem pós-facelifting<small>5 sessões de 40 min, facial e torácica</small></span><span class="p-value">R$ 560</span></li>
+          <li><span class="p-name">Atendimento pré e pós-operatório<small>Conforme região e avaliação</small></span><span class="p-value">Consultar</span></li>
+        </ul>
+        <p class="catalog-note">Ventosaterapia e pedras vulcânicas aquecidas podem ser associadas ao atendimento, sem custo adicional, conforme avaliação. Atendimentos para gestantes e pós-parto também passam por avaliação individual.</p>
+        <a class="text-link" href="https://wa.me/5551989286682?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Yalu%20Brasil%20e%20quero%20saber%20mais%20sobre%20os%20cuidados%20de%20corpo%20e%20rosto." target="_blank" rel="noopener noreferrer">Falar com a Yalu <span>↗</span></a>
+      </article>
+
+      <article class="catalog-card" id="catalogo-beauty">
+        <span class="eyebrow">Com Kathlyn Carvalho</span>
+        <h3>Beauty — unhas &amp; olhar</h3>
+        <p class="cat-sub">Alongamento, esmaltação, Spa dos Pés, cílios e sobrancelhas.</p>
+        <ul class="price-list">
+          <li><span class="p-name">Alongamento em fibra<small>Com esmaltação em gel</small></span><span class="p-value">R$ 230</span></li>
+          <li><span class="p-name">Manutenção de fibra<small>Com esmaltação em gel</small></span><span class="p-value">R$ 150</span></li>
+          <li><span class="p-name">Banho de gel<small>Com esmaltação em gel</small></span><span class="p-value">R$ 150</span></li>
+          <li><span class="p-name">Blindagem<small>Com esmaltação em gel</small></span><span class="p-value">R$ 120</span></li>
+          <li><span class="p-name">Pés com esmaltação em gel</span><span class="p-value">R$ 95</span></li>
+          <li><span class="p-name">Pé e mão simples<small>Esmaltação tradicional</small></span><span class="p-value">R$ 80</span></li>
+          <li><span class="p-name">Spa dos Pés<small>Três propostas — ver seção acima</small></span><span class="p-value">R$ 129 · R$ 169 · R$ 189+</span></li>
+          <li><span class="p-name">Lash lifting</span><span class="p-value">R$ 135</span></li>
+          <li><span class="p-name">Brow lamination</span><span class="p-value">R$ 135</span></li>
+          <li><span class="p-name">Remoção de alongamento</span><span class="p-value">R$ 70</span></li>
+          <li><span class="p-name">Remoções</span><span class="p-value">R$ 50</span></li>
+          <li><span class="p-name">Francesinha</span><span class="p-value">R$ 30</span></li>
+          <li><span class="p-name">Troca de formato</span><span class="p-value">R$ 30</span></li>
+          <li><span class="p-name">Aumento do alongamento</span><span class="p-value">R$ 30</span></li>
+          <li><span class="p-name">Reposição de unha quebrada</span><span class="p-value">R$ 20</span></li>
+          <li><span class="p-name">Decoração</span><span class="p-value">R$ 5 por unha</span></li>
+        </ul>
+        <p class="catalog-note">Os serviços Beauty são agendados direto com a Kathlyn, pelo WhatsApp dela ou pelo Instagram <a href="https://www.instagram.com/kath.bcare/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">@kath.bcare</a>.</p>
+        <a class="text-link" href="https://wa.me/5551995266593?text=Ol%C3%A1%2C%20Kathlyn!%20Vim%20pelo%20site%20da%20Yalu%20Brasil%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20Beauty." target="_blank" rel="noopener noreferrer">Agendar com a Kathlyn <span>↗</span></a>
+      </article>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROFISSIONAIS -->
+  <section class="band-dark" id="profissionais">
+    <svg class="watermark left" aria-hidden="true"><use href="#yalu-y"></use></svg>
+    <div class="section-wrap">
+    <div class="section-heading">
+      <span class="eyebrow">Quem cuida de você</span>
+      <h2>Duas profissionais, um só cuidado.</h2>
+      <p>A Yalu nasceu do encontro de duas frentes que se completam: o cuidado corporal e facial da Hayane, e o Beauty da Kathlyn — sempre com atendimento humanizado, da escuta inicial ao acompanhamento depois da sessão.</p>
+    </div>
+    <div class="pro-grid">
+      <article class="pro-card">
+        <div class="pro-photo"><img src="assets/hayane.jpg" alt="Retrato de Hayane Miranda, idealizadora da Yalu Brasil" loading="lazy" /></div>
+        <div class="pro-body">
+          <span class="pro-role">Corpo · rosto · bem-estar</span>
+          <h3>Hayane Miranda</h3>
+          <p>Uma das idealizadoras da Yalu Brasil, a Hayane acredita que o cuidado vai além do procedimento: está na escuta, na atenção aos detalhes e na experiência que cada pessoa leva consigo.</p>
+          <p>Massoterapeuta clínica e esteticista há 14 anos, é pupila do método Renata França desde 2019 e graduanda em Fisioterapia. Atua com drenagem, massoterapia e estética corporal há cerca de 10 anos, incluindo acompanhamento pré e pós-operatório.</p>
+          <div class="pro-tags">
+            <span>Drenagem linfática</span><span>Massoterapia</span><span>Liberação miofascial</span><span>Skincare</span><span>Pós-operatório</span><span>Gestantes e pós-parto</span>
+          </div>
+          <div class="pro-actions">
+            <a class="text-link" href="https://wa.me/5551989286682?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Yalu%20Brasil%20e%20quero%20agendar%20um%20cuidado%20com%20a%20Hayane." target="_blank" rel="noopener noreferrer">Agendar com a Hayane <span>↗</span></a>
+            <a class="text-link" href="https://www.instagram.com/hayanemiranda/" target="_blank" rel="noopener noreferrer">@hayanemiranda <span>↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pro-card pro-card--kath">
+        <div class="pro-photo"><img src="assets/kath-editorial.jpg" alt="Retrato de Kathlyn Carvalho, idealizadora da Yalu Brasil e responsável pelo Beauty" loading="lazy" /></div>
+        <div class="pro-body">
+          <span class="pro-role">Beauty · unhas &amp; olhar</span>
+          <h3>Kathlyn Carvalho</h3>
+          <p>À frente do Beauty da Yalu, a Kathlyn cuida das unhas e do olhar com técnica e atenção ao seu estilo: alongamento em fibra, blindagem, esmaltação em gel, Spa dos Pés, lash lifting e brow lamination.</p>
+          <p>Para agendar um serviço Beauty, fale direto com ela: é a Kathlyn quem confirma horários e combina os detalhes do seu atendimento.</p>
+          <div class="pro-tags">
+            <span>Alongamento em fibra</span><span>Blindagem</span><span>Spa dos Pés</span><span>Lash lifting</span><span>Brow lamination</span>
+          </div>
+          <div class="pro-actions">
+            <a class="text-link" href="https://wa.me/5551995266593?text=Ol%C3%A1%2C%20Kathlyn!%20Vim%20pelo%20site%20da%20Yalu%20Brasil%20e%20quero%20agendar%20um%20servi%C3%A7o%20Beauty." target="_blank" rel="noopener noreferrer">Agendar com a Kathlyn <span>↗</span></a>
+            <a class="text-link" href="https://www.instagram.com/kath.bcare/" target="_blank" rel="noopener noreferrer">@kath.bcare <span>↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section class="section-wrap" aria-label="Recursos complementares">
+    <div class="complementary">
+      <span class="eyebrow">Possibilidades de cuidado</span>
+      <h2>Recursos que podem compor sua experiência.</h2>
+      <p style="margin:0;max-width:720px">Conforme a avaliação e a proposta do seu atendimento, outros recursos podem ser associados à sessão para potencializar o cuidado:</p>
+      <div class="chip-row">
+        <span>Ventosaterapia</span><span>Pedras vulcânicas aquecidas</span><span>Ultrassom</span><span>Esfoliação corporal</span><span>Pump</span><span>Bambuterapia</span><span>Rolo turbo</span><span>Manta térmica</span><span>Dermocosméticos termoativos</span><span>Alta frequência (facial)</span>
+      </div>
+      <div class="button-row">
+        <a class="text-link" href="https://wa.me/5551989286682?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Yalu%20Brasil%20e%20quero%20consultar%20os%20recursos%20complementares." target="_blank" rel="noopener noreferrer">Consultar possibilidades <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="section-wrap" id="galeria" style="padding-top:0">
+    <div class="section-heading">
+      <span class="eyebrow">Um pouco da nossa rotina</span>
+      <h2>Cuidado em cada detalhe.</h2>
+      <p>Um olhar sobre o espaço, os recursos e os momentos de atendimento da Yalu.</p>
+    </div>
+    <div class="photo-grid">
+      <figure><img src="assets/gal-espaco.jpg" alt="Detalhes e produtos organizados no espaço Yalu" loading="lazy" /><figcaption>Detalhes do espaço</figcaption></figure>
+      <figure><img src="assets/gal-cuidado.jpg" alt="Profissional realizando atendimento de cuidado corporal" loading="lazy" /><figcaption>Cuidado individualizado</figcaption></figure>
+      <figure><img src="assets/gal-manta.jpg" alt="Manta térmica, recurso utilizado em experiências corporais" loading="lazy" /><figcaption>Recursos de bem-estar</figcaption></figure>
+      <figure><img src="assets/gal-corporal.jpg" alt="Registro de atendimento corporal na Yalu" loading="lazy" /><figcaption>Experiências corporais</figcaption></figure>
+      <figure class="photo-pair">
+        <div class="pair-side"><img src="assets/kath-unhas-antes.jpg" alt="Unhas curtas e naturais antes do atendimento — o antes de um antes e depois do Beauty da Kathlyn" loading="lazy" /><figcaption>Antes — unhas naturais</figcaption></div>
+        <div class="pair-side"><img src="assets/kath-unhas-depois.jpg" alt="Unhas longas com ombré branco e nude depois do atendimento — o depois do antes e depois do Beauty da Kathlyn" loading="lazy" /><figcaption>Depois — ombré branco e nude</figcaption></div>
+      </figure>
+      <figure><img src="assets/kath-brow.jpg" alt="Antes e depois de brow lamination da Kathlyn: sobrancelhas alinhadas, definidas e com fios penteados para cima" loading="lazy" /><figcaption>Brow lamination — antes e depois</figcaption></figure>
+      <figure><img src="assets/kath-banho-gel.jpg" alt="Unhas longas com banho de gel e esmaltação perolada, serviço Beauty da Kathlyn" loading="lazy" /><figcaption>Banho de gel perolado</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="reviews-band" id="avaliacoes">
+    <div class="section-wrap">
+      <div class="reviews-head">
+        <span class="eyebrow">Avaliações no Google</span>
+        <h2>O que estão dizendo sobre nós</h2>
+        <div class="rating-summary">
+          <span class="rating-number">5,0</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="rating-count">de 5 · 56 avaliações no Google</span>
+        </div>
+      </div>
+      <div class="reviews-carousel" id="reviews-carousel">
+        <div class="reviews-stage">
+        <article class="review-card review-slide is-active">
+          <header>
+            <span class="review-avatar" style="background:#49656B" aria-hidden="true">P</span>
+            <div class="review-id"><strong>Paula Stradolini</strong><span>11 de junho de 2026</span></div>
+            <span class="google-mark" aria-label="Google"><span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span></span>
+          </header>
+          <span class="stars" role="img" aria-label="Avaliação de 5 de 5 estrelas">★★★★★</span>
+          <p>Já na primeira sessão tive uma experiência incrível. Ela é extremamente atenciosa e faz com que a gente se sinta muito à vontade. A drenagem é maravilhosa, você sai da sessão se sentindo muito mais leve, relaxada e renovada.</p>
+        </article>
+        <article class="review-card review-slide">
+          <header>
+            <span class="review-avatar" style="background:#6B4E3D" aria-hidden="true">M</span>
+            <div class="review-id"><strong>Marina Franzmann</strong><span>30 de outubro de 2023</span></div>
+            <span class="google-mark" aria-label="Google"><span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span></span>
+          </header>
+          <span class="stars" role="img" aria-label="Avaliação de 5 de 5 estrelas">★★★★★</span>
+          <p>A abordagem do trabalho dela é 100% humanizada, e isso faz toda a diferença, é como se ela entendesse intuitivamente o que o seu corpo e mente precisam em cada sessão!</p>
+        </article>
+        <article class="review-card review-slide">
+          <header>
+            <span class="review-avatar" style="background:#8B5538" aria-hidden="true">L</span>
+            <div class="review-id"><strong>Letícia Meneguetti</strong><span>18 de julho de 2024</span></div>
+            <span class="google-mark" aria-label="Google"><span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span></span>
+          </header>
+          <span class="stars" role="img" aria-label="Avaliação de 5 de 5 estrelas">★★★★★</span>
+          <p>O método de drenagem linfática utilizado por ela é muito eficaz. Vai muito além da estética, é uma questão de saúde e bem-estar.</p>
+        </article>
+        <article class="review-card review-slide">
+          <header>
+            <span class="review-avatar" style="background:#344E53" aria-hidden="true">F</span>
+            <div class="review-id"><strong>Flávia Paim</strong><span>18 de julho de 2024</span></div>
+            <span class="google-mark" aria-label="Google"><span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span></span>
+          </header>
+          <span class="stars" role="img" aria-label="Avaliação de 5 de 5 estrelas">★★★★★</span>
+          <p>Profissional ímpar! Fechar um serviço com a Hay não é apenas pagar por uma prestação de serviço, mas sim investir na própria saúde com qualidade!</p>
+        </article>
+        <article class="review-card review-slide">
+          <header>
+            <span class="review-avatar" style="background:#7A6A53" aria-hidden="true">D</span>
+            <div class="review-id"><strong>Danielle Cunha</strong><span>18 de julho de 2024</span></div>
+            <span class="google-mark" aria-label="Google"><span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span></span>
+          </header>
+          <span class="stars" role="img" aria-label="Avaliação de 5 de 5 estrelas">★★★★★</span>
+          <p>Faço drenagem com ela há quase dois anos e cada sessão é levada com dedicação, cuidado e bom humor sempre.</p>
+        </article>
+        </div>
+        <div class="reviews-controls">
+          <button class="review-arrow" type="button" data-review-prev aria-label="Avaliação anterior">‹</button>
+          <div class="reviews-dots" role="tablist" aria-label="Escolher avaliação">
+            <button class="review-dot is-active" type="button" data-review-dot="0" aria-label="Avaliação de Paula Stradolini"></button>
+            <button class="review-dot" type="button" data-review-dot="1" aria-label="Avaliação de Marina Franzmann"></button>
+            <button class="review-dot" type="button" data-review-dot="2" aria-label="Avaliação de Letícia Meneguetti"></button>
+            <button class="review-dot" type="button" data-review-dot="3" aria-label="Avaliação de Flávia Paim"></button>
+            <button class="review-dot" type="button" data-review-dot="4" aria-label="Avaliação de Danielle Cunha"></button>
+          </div>
+          <button class="review-arrow" type="button" data-review-next aria-label="Próxima avaliação">›</button>
+        </div>
+      </div>
+      <div class="reviews-link-row">
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hay+Est%C3%A9tica+Humanizada%2C+Rua+Fernandes+Vieira%2C+637+-+Bom+Fim%2C+Porto+Alegre+-+RS" target="_blank" rel="noopener noreferrer">Ver todas as avaliações no Google <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTES DE AGENDAR -->
+  <section class="clarity-band">
+    <div class="section-wrap clarity-inner">
+      <div>
+        <span class="eyebrow">Antes de agendar</span>
+        <h2>O essencial,<br />com clareza.</h2>
+        <p>Queremos que sua experiência seja leve desde o primeiro contato. Estas são as combinações básicas do atendimento na Yalu:</p>
+      </div>
+      <div class="clarity-grid">
+        <article><b>01</b><h4>Reserva do horário</h4><p>Seu horário é confirmado com sinal de 60% ou pagamento integral via Pix. Também é possível pagar no crédito, por link do Mercado Pago.</p></article>
+        <article><b>02</b><h4>Primeira experiência</h4><p>Toda primeira sessão começa com avaliação e anamnese — é a partir dela que montamos o cuidado ideal para você.</p></article>
+        <article><b>03</b><h4>Chegue com calma</h4><p>Temos 15 minutos de tolerância para atrasos. Se algo acontecer, avise pelo WhatsApp para combinarmos o melhor caminho.</p></article>
+        <article><b>04</b><h4>Horários</h4><p>Atendemos conforme a agenda da semana. Aos sábados e feriados, normalmente das 7h às 13h — confirme a disponibilidade no atendimento.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-wrap" id="faq">
+    <div class="section-heading">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>O que você pode estar se perguntando.</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Drenagem linfática emagrece?</summary>
+        <p>Não. A drenagem atua no transporte de líquidos e no manejo do inchaço: quando o excesso de líquido diminui, o volume e as medidas ligadas ao edema podem reduzir — mas isso não é perda de gordura. Gordura não sai pela urina, e a Yalu não promete emagrecimento com drenagem.</p>
+      </details>
+      <details>
+        <summary>Como funciona a primeira experiência?</summary>
+        <p>Você conversa com a gente pelo WhatsApp, conta o que procura e combinamos dia e turno. Na primeira sessão, fazemos avaliação e anamnese antes do atendimento — e, se fizer sentido para o seu objetivo, montamos um plano de tratamento a partir dela.</p>
+      </details>
+      <details>
+        <summary>Como agendo unhas, cílios e sobrancelhas?</summary>
+        <p>Os serviços Beauty são agendados direto com a Kathlyn, pelo WhatsApp dela: (51) 99526-6593. Por aqui, apresentamos os serviços e tiramos dúvidas; quem confirma o horário é ela.</p>
+      </details>
+      <details>
+        <summary>Vocês atendem gestantes e pós-operatório?</summary>
+        <p>Sim, com avaliação individual. Para pós-operatório, respeitamos a prescrição do seu cirurgião — inclusive o número de sessões indicado. Condições de saúde específicas podem pedir liberação médica antes do atendimento.</p>
+      </details>
+      <details>
+        <summary>Preciso remarcar. Como faço?</summary>
+        <p>Avise pelo WhatsApp o quanto antes para combinarmos um novo horário. As condições de remarcação e cancelamento são confirmadas com você no momento da reserva.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- AGENDAMENTO -->
+  <section class="band-dark" id="agendar">
+    <svg class="watermark" aria-hidden="true"><use href="#yalu-y"></use></svg>
+    <div class="section-wrap">
+    <div class="booking-grid">
+      <div>
+        <span class="eyebrow">Agendamento e orçamento</span>
+        <h2>Vamos encontrar o seu momento?</h2>
+        <p>Preencha ao lado e continue no WhatsApp: sua mensagem já chega montada para a gente, com o cuidado que você escolheu. Quem recebe é a Yasmin, assistente aqui na Yalu, que acolhe você e encaminha para a profissional certa.</p>
+        <p>Prefere ir direto? Toque no botão flutuante ou fale com a gente pelo <a href="https://www.instagram.com/somos.yalubrasil/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Instagram @somos.yalubrasil</a>.</p>
+      </div>
+      <form class="booking-form" id="booking-form" novalidate>
+        <div class="form-error" id="form-error" role="alert">Conte para a gente seu nome e escolha um cuidado para montarmos sua mensagem.</div>
+        <div class="field">
+          <label for="f-nome">Seu nome *</label>
+          <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" />
+        </div>
+        <div class="field">
+          <label for="f-servico">O que você procura? *</label>
+          <select id="f-servico" name="servico">
+            <option value="" selected>Escolha uma opção…</option>
+            <optgroup label="Especial de Natal">
+              <option data-target="geral">Leveza Yalu — drenagem</option>
+              <option data-target="geral">Yalu Glow — skincare</option>
+              <option data-target="kathlyn">Ritual Mãos &amp; Pés</option>
+              <option data-target="geral">Yalu Celebration — corpo + Beauty</option>
+              <option data-target="geral">Gift Card Yalu</option>
+            </optgroup>
+            <optgroup label="Corpo e rosto — Hayane">
+              <option data-target="geral">Drenagem linfática manual</option>
+              <option data-target="geral">Massoterapia / liberação miofascial</option>
+              <option data-target="geral">FLOW — drenagem + liberação</option>
+              <option data-target="geral">Massagem desportiva</option>
+              <option data-target="geral">Skincare / limpeza de pele</option>
+              <option data-target="geral">Pré ou pós-operatório</option>
+              <option data-target="geral">Planos de tratamento</option>
+            </optgroup>
+            <optgroup label="Beauty — Kathlyn">
+              <option data-target="kathlyn">Unhas — alongamento, blindagem ou esmaltação</option>
+              <option data-target="kathlyn">Spa dos Pés</option>
+              <option data-target="kathlyn">Lash lifting / brow lamination</option>
+            </optgroup>
+            <option data-target="geral">Outro cuidado / ainda não sei</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-turno">Dia e turno de preferência</label>
+          <input id="f-turno" name="turno" type="text" placeholder="Ex.: sábado de manhã, ou dias de semana à tarde" />
+        </div>
+        <div class="field">
+          <label for="f-msg">Quer contar mais alguma coisa?</label>
+          <textarea id="f-msg" name="mensagem" placeholder="Ex.: é minha primeira vez, estou no pós-parto, quero presentear minha mãe…"></textarea>
+        </div>
+        <button class="button button-primary" type="submit" style="width:100%">Continuar no WhatsApp <span>↗</span></button>
+        <p class="form-note">Ao continuar, você abre o WhatsApp com a mensagem pronta — é só enviar. Serviços Beauty vão direto para a Kathlyn; os demais, para o atendimento geral da Yalu.</p>
+      </form>
+    </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section-wrap" id="contato">
+    <div class="contact-panel">
+      <div>
+        <span class="eyebrow">Venha nos visitar</span>
+        <h2>Seu momento de cuidado tem endereço.</h2>
+        <p class="contact-lines">
+          Rua Fernandes Vieira, 637 — sala 308, 3º andar<br />
+          Bom Fim · Porto Alegre · RS, 90035-091<br />
+          Perto do Brique da Redenção, em frente ao Mix Natural.<br />
+          <small>Às terças, a partir das 16h, a Hayane também atende na Loureiro da Silva, 1940 — sala 903.</small>
+        </p>
+        <div class="button-row">
+          <a class="button button-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Fernandes+Vieira%2C+637+-+Bom+Fim%2C+Porto+Alegre+-+RS" target="_blank" rel="noopener noreferrer">Como chegar <span>↗</span></a>
+        </div>
+      </div>
+      <div class="contact-side">
+        <p style="margin:0 0 10px">Escolha sua experiência e converse com a gente para combinar os próximos passos:</p>
+        <a class="text-link" href="https://wa.me/5551989286682?text=Ol%C3%A1!%20Conheci%20o%20site%20da%20Yalu%20Brasil%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer">WhatsApp da Yalu — (51) 98928-6682 <span>↗</span></a>
+        <a class="text-link" href="https://wa.me/5551995266593?text=Ol%C3%A1%2C%20Kathlyn!%20Conheci%20o%20site%20da%20Yalu%20Brasil%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20Beauty." target="_blank" rel="noopener noreferrer">WhatsApp da Kathlyn — Beauty <span>↗</span></a>
+        <a class="text-link" href="https://www.instagram.com/somos.yalubrasil/" target="_blank" rel="noopener noreferrer">Instagram @somos.yalubrasil <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- PÁGINA DA CAMPANHA DE NATAL — início (natal.html) -->
+<main id="view-natal" hidden>
+  <div class="camp-page" id="inicio">
+    <div class="camp-topbar">
+      <a class="camp-brand" href="#home" data-go-home aria-label="Yalu Brasil — home"><img src="assets/logo-wide.png" alt="Yalu Brasil" /></a>
+      <a class="camp-home-link" href="index.html" data-go-home><span aria-hidden="true">←</span> home</a>
+    </div>
+    <div class="camp-hero">
+      <span class="natal-kicker">Campanha de Natal · início</span>
+      <h1>Natal <em>Yalu</em></h1>
+      <p class="natal-subtitle">Um presente para sentir-se bem.</p>
+      <p class="camp-lead">Preparamos rituais especiais para presentear — e se presentear — neste Natal. Conheça a campanha e escolha o seu momento de cuidado.</p>
+    </div>
+    <div class="camp-grid">
+      <article class="camp-card">
+        <span class="camp-card-tag">Skincare Basic</span>
+        <h2>Yalu Glow Basic</h2>
+        <div class="gift-price" aria-label="Valor do Yalu Glow Basic: 149 reais">
+          <span class="gift-price-value gift-price-value--teal">R$ 149</span>
+        </div>
+        <p class="camp-lead"><strong>45 min a 1h</strong></p>
+        <ul class="camp-features">
+          <li>Higienização</li>
+          <li>Vapor</li>
+          <li>Cuidados preparatórios da pele</li>
+        </ul>
+        <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20plano%20Yalu%20Glow%20Basic%20%28Skincare%20Basic%20%E2%80%94%20R%24%20149%2C%2045%20min%20a%201h%29.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero este plano <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="camp-card">
+        <span class="camp-card-tag">Skincare Premium</span>
+        <h2>Yalu Glow Premium</h2>
+        <div class="gift-price" aria-label="Valor do Yalu Glow Premium: 247 reais">
+          <span class="gift-price-value gift-price-value--teal">R$ 247</span>
+        </div>
+        <p class="camp-lead"><strong>1h a 1h20</strong></p>
+        <ul class="camp-features">
+          <li>Protocolo completo</li>
+          <li>Extração de comedões</li>
+          <li>Peeling de diamante</li>
+          <li>Alta frequência</li>
+          <li>Ozônio</li>
+        </ul>
+        <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20plano%20Yalu%20Glow%20Premium%20%28Skincare%20Premium%20%E2%80%94%20R%24%20247%2C%201h%20a%201h20%29.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero este plano <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="camp-card camp-gift">
+        <span class="camp-card-tag">Ritual completo</span>
+        <h2>Gift Card</h2>
+        <div class="gift-price" aria-label="Valor do Gift Card: 527 reais">
+          <span class="gift-price-value">R$ 527</span>
+        </div>
+        <p class="camp-desc"><strong>Cartão físico — não é virtual.</strong> Um presente para entregar em mãos, com laço e foto personalizada.<br /><strong>Ritual completo de fim de ano:</strong></p>
+        <ul class="camp-features">
+          <li>Skincare Premium</li>
+          <li>Massagem</li>
+          <li>Esmaltação de pé e mão simples</li>
+        </ul>
+        <p class="gift-note" style="margin-top:0"><strong>Adendo:</strong> confecção de gift card personalizado com foto para presentear quem a gente ama.</p>
+        <p class="gift-meta">Agendamento até 12 de fevereiro de 2027.</p>
+        <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20Gift%20Card%20%E2%80%94%20Ritual%20completo%20de%20fim%20de%20ano.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero o Gift Card <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+    <div class="camp-foot">
+      <a class="camp-home-link" href="index.html" data-go-home><span aria-hidden="true">←</span> Voltar para home</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <a class="brand" href="#home" aria-label="Yalu Brasil — voltar para home"><img src="assets/logo-wide.png" alt="Yalu Brasil" /></a>
+  <span>Beleza · Bem-estar · Autocuidado</span>
+  <span>Rua Fernandes Vieira, 637 — Bom Fim, Porto Alegre · © <span data-year>2026</span> Yalu Brasil</span>
+  <span class="footer-credit">Feito por: <a href="https://www.instagram.com/lastronode/" target="_blank" rel="noopener noreferrer">@lastronode</a></span>
+</footer>
+
+<!-- POP-UP NATAL -->
+<div class="natal-modal" id="natal-popup" role="dialog" aria-modal="true" aria-labelledby="natal-titulo" hidden>
+  <div class="natal-backdrop" data-close-natal></div>
+  <div class="natal-dialog">
+    <button class="natal-close" type="button" data-close-natal aria-label="Fechar pop-up de Natal">✕</button>
+    <div class="natal-dialog-top">
+      <span class="natal-kicker">Campanha de Natal</span>
+      <h2 id="natal-titulo">Natal <em>Yalu</em></h2>
+      <p class="natal-subtitle">Um presente para sentir-se bem.</p>
+    </div>
+    <div class="natal-body">
+      <p class="natal-lead">Preparamos rituais especiais para presentear — e se presentear — neste Natal. Conheça a campanha e escolha o seu momento de cuidado.</p>
+      <ul class="natal-list">
+        <li class="natal-item">
+          <div class="natal-item-head">
+            <h3>Yalu Glow Basic</h3>
+            <span class="natal-price-big">R$ 149</span>
+          </div>
+          <p><strong>45 min a 1h · Skincare Basic</strong><br />Higienização, vapor e cuidados preparatórios da pele.</p>
+          <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pelo%20pop-up%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20plano%20Yalu%20Glow%20Basic%20%28Skincare%20Basic%20%E2%80%94%20R%24%20149%2C%2045%20min%20a%201h%29.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero este plano <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="natal-item">
+          <div class="natal-item-head">
+            <h3>Yalu Glow Premium</h3>
+            <span class="natal-price-big">R$ 247</span>
+          </div>
+          <p><strong>1h a 1h20 · Skincare Premium</strong><br />Protocolo completo com extração de comedões, peeling de diamante, alta frequência e ozônio.</p>
+          <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pelo%20pop-up%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20plano%20Yalu%20Glow%20Premium%20%28Skincare%20Premium%20%E2%80%94%20R%24%20247%2C%201h%20a%201h20%29.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero este plano <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="natal-item natal-gift-card gift-card-interactive">
+          <div class="gift-scene" id="gift-scene" title="Abrir o Gift Card">
+            <div class="gift-book">
+              <div class="gift-warm-light" aria-hidden="true"></div>
+              <div class="gift-inside">
+                <div class="gift-inner">
+                  <svg class="gift-branch" viewBox="0 0 34 92" fill="none" aria-hidden="true"><path d="M17 88 C17 60 17 32 17 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M17 68 C9 64 5 56 6 48 C13 50 17 58 17 68Z" fill="currentColor" opacity=".7"/><path d="M17 54 C25 50 29 42 28 34 C21 36 17 44 17 54Z" fill="currentColor" opacity=".7"/><path d="M17 38 C10 34 6 27 7 20 C13 22 17 29 17 38Z" fill="currentColor" opacity=".55"/><path d="M17 24 C23 20 27 14 26 7 C20 9 17 16 17 24Z" fill="currentColor" opacity=".55"/></svg>
+                  <p class="gift-quote">Um presente que é também um convite para pausar, respirar e cuidar de si.</p>
+                  <div class="natal-item-head">
+                    <h3>Gift Card</h3>
+                    <span class="natal-tag">Ritual completo</span>
+                  </div>
+                  <div class="gift-price" aria-label="Valor do Gift Card: 527 reais">
+                    <span class="gift-price-value">R$ 527</span>
+                  </div>
+                  <div class="gift-open-layout">
+                    <p class="gift-desc"><strong>Cartão físico — não é virtual.</strong> Um presente para entregar em mãos, com laço e foto personalizada.<br /><strong>Ritual completo de fim de ano:</strong> skincare Premium + massagem + esmaltação de pé e mão simples.</p>
+                    <div class="gift-photo-slot" aria-label="Espaço reservado para a foto personalizada do cartão">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17 L9.5 11.5 L14 15 L17.5 12 L21 15.5"/></svg>
+                      <strong>Sua foto</strong>
+                      <span>Espaço da foto personalizada</span>
+                    </div>
+                  </div>
+                  <ul class="gift-features">
+                    <li>Cartão físico</li>
+                    <li>Laço</li>
+                    <li>Foto personalizada</li>
+                  </ul>
+                  <p class="gift-note"><strong>Adendo:</strong> confecção de gift card personalizado com foto para presentear quem a gente ama.</p>
+                  <p class="gift-meta">Agendamento até 12 de fevereiro de 2027.</p>
+                  <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pelo%20pop-up%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20Gift%20Card%20%E2%80%94%20Ritual%20completo%20de%20fim%20de%20ano.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero o Gift Card <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <div class="gift-sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="gift-bow" aria-hidden="true">
+                <svg viewBox="0 0 120 74" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="gift-gold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#F3D98B"/>
+                      <stop offset=".5" stop-color="#D8B978"/>
+                      <stop offset="1" stop-color="#A9852F"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M54 42 L42 70 L53 63 L60 71 L61 46 Z" fill="url(#gift-gold)" stroke="rgba(122,90,20,.35)" stroke-width="1"/>
+                  <path d="M66 42 L78 70 L67 63 L60 71 L59 46 Z" fill="url(#gift-gold)" stroke="rgba(122,90,20,.35)" stroke-width="1"/>
+                  <path d="M60 34 C42 8 12 4 9 24 C6 42 38 50 60 34 Z" fill="url(#gift-gold)" stroke="rgba(122,90,20,.35)" stroke-width="1"/>
+                  <path d="M60 34 C78 8 108 4 111 24 C114 42 82 50 60 34 Z" fill="url(#gift-gold)" stroke="rgba(122,90,20,.35)" stroke-width="1"/>
+                  <path d="M60 34 C48 20 28 14 20 22 C14 28 22 38 34 40 C44 42 54 39 60 34 Z" fill="#F7E5AE" opacity=".65"/>
+                  <path d="M60 34 C72 20 92 14 100 22 C106 28 98 38 86 40 C76 42 66 39 60 34 Z" fill="#F7E5AE" opacity=".65"/>
+                  <circle cx="60" cy="35" r="9.5" fill="url(#gift-gold)" stroke="rgba(122,90,20,.4)" stroke-width="1"/>
+                  <circle cx="57" cy="32" r="3" fill="#F9EDBE" opacity=".8"/>
+                </svg>
+              </div>
+              <div class="gift-flap gift-flap--top" aria-hidden="true"></div>
+              <div class="gift-flap gift-flap--bottom" aria-hidden="true"></div>
+              <div class="gift-cover-logo" aria-hidden="true">
+                <svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><use href="#yalu-y"></use></svg>
+                <span>
+                  <span class="gift-cover-brand">Yalu</span>
+                  <span class="gift-cover-sub">Brasil</span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <button class="gift-toggle" type="button" aria-expanded="false" aria-controls="gift-scene">Abrir o cartão</button>
+        </li>
+      </ul>
+      <div class="natal-actions">
+        <a class="button button-primary" href="natal.html" data-ver-campanha>Ver a campanha <span>↗</span></a>
+        <button class="natal-dismiss" type="button" data-close-natal>Agora não</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a class="floating-cta" href="https://wa.me/5551989286682?text=Ol%C3%A1!%20Conheci%20o%20site%20da%20Yalu%20Brasil%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer">Fale com a Yasmin <span>↗</span></a>
+
+<script>
+(function () {
+  var WA_GERAL = "5551989286682";
+  var WA_KATH = "5551995266593";
+
+  /* Menu mobile */
+  var toggle = document.querySelector(".menu-toggle");
+  var nav = document.querySelector(".main-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+      toggle.textContent = open ? "✕" : "☰";
+    });
+    nav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Abrir menu");
+        toggle.textContent = "☰";
+      });
+    });
+  }
+
+  /* Ano do rodapé */
+  document.querySelectorAll("[data-year]").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+  /* Rituais: seleção de card atualiza o painel de detalhes */
+  var slides = Array.prototype.slice.call(document.querySelectorAll(".ritual-slide"));
+  var fields = {
+    category: document.getElementById("rd-category"),
+    name: document.getElementById("rd-name"),
+    description: document.getElementById("rd-description"),
+    duration: document.getElementById("rd-duration"),
+    price: document.getElementById("rd-price"),
+    note: document.getElementById("rd-note")
+  };
+  var cta = document.getElementById("rd-cta");
+  function activate(slide) {
+    slides.forEach(function (s) {
+      var active = s === slide;
+      s.classList.toggle("is-active", active);
+      s.setAttribute("aria-pressed", String(active));
+    });
+    if (fields.category) fields.category.textContent = slide.dataset.category || "";
+    if (fields.name) fields.name.textContent = slide.dataset.name || "";
+    if (fields.description) fields.description.textContent = slide.dataset.description || "";
+    if (fields.duration) fields.duration.textContent = slide.dataset.duration || "";
+    if (fields.price) fields.price.textContent = slide.dataset.price || "";
+    if (fields.note) fields.note.textContent = slide.dataset.note || "";
+    if (cta) {
+      var msg = "Olá! Vim pelo site da Yalu Brasil e gostaria de saber mais sobre " + (slide.dataset.name || "os rituais") + ".";
+      cta.href = "https://wa.me/" + WA_GERAL + "?text=" + encodeURIComponent(msg);
+    }
+  }
+  var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+  slides.forEach(function (slide) {
+    slide.addEventListener("click", function () { activate(slide); });
+    slide.addEventListener("pointerenter", function (event) {
+      if (finePointer.matches && event.pointerType === "mouse") activate(slide);
+    });
+  });
+  if (slides.length) activate(slides[0]);
+
+  /* Catálogo: modal de consulta */
+  var catalogModal = document.getElementById("catalogo");
+  if (catalogModal) {
+    var catalogCloseBtn = catalogModal.querySelector(".catalog-close");
+    var lastCatalogTrigger = null;
+    function openCatalog(trigger) {
+      lastCatalogTrigger = trigger || null;
+      catalogModal.hidden = false;
+      catalogModal.classList.add("open");
+      document.body.classList.add("modal-open");
+      if (catalogCloseBtn) catalogCloseBtn.focus();
+    }
+    function closeCatalog() {
+      catalogModal.classList.remove("open");
+      catalogModal.hidden = true;
+      document.body.classList.remove("modal-open");
+      if (lastCatalogTrigger && lastCatalogTrigger.focus) lastCatalogTrigger.focus();
+    }
+    document.querySelectorAll("[data-open-catalog]").forEach(function (trigger) {
+      trigger.addEventListener("click", function (event) {
+        event.preventDefault();
+        openCatalog(trigger);
+      });
+    });
+    catalogModal.querySelectorAll("[data-close-catalog]").forEach(function (el) {
+      el.addEventListener("click", closeCatalog);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && catalogModal.classList.contains("open")) closeCatalog();
+    });
+  }
+
+  /* Formulário de agendamento → WhatsApp */
+  var form = document.getElementById("booking-form");
+  if (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var nome = document.getElementById("f-nome").value.trim();
+      var select = document.getElementById("f-servico");
+      var option = select.options[select.selectedIndex];
+      var servico = option ? option.textContent.trim() : "";
+      var target = option && option.dataset ? option.dataset.target : "geral";
+      var turno = document.getElementById("f-turno").value.trim();
+      var extra = document.getElementById("f-msg").value.trim();
+      var error = document.getElementById("form-error");
+      if (!nome || !select.value) {
+        if (error) error.classList.add("show");
+        return;
+      }
+      if (error) error.classList.remove("show");
+      var lines = [];
+      lines.push(target === "kathlyn" ? "Olá, Kathlyn! Meu nome é " + nome + "." : "Olá! Meu nome é " + nome + ".");
+      lines.push("Vim pelo site da Yalu Brasil e tenho interesse em: " + servico + ".");
+      if (turno) lines.push("Preferência de dia/turno: " + turno + ".");
+      if (extra) lines.push(extra);
+      var number = target === "kathlyn" ? WA_KATH : WA_GERAL;
+      window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+    });
+  }
+
+  /* Avaliações: carrossel automático centralizado */
+  var reviewsCarousel = document.getElementById("reviews-carousel");
+  if (reviewsCarousel) {
+    var reviewSlides = Array.prototype.slice.call(reviewsCarousel.querySelectorAll(".review-slide"));
+    var reviewDots = Array.prototype.slice.call(reviewsCarousel.querySelectorAll("[data-review-dot]"));
+    var reviewIndex = 0;
+    var reviewTimer = null;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function showReview(next) {
+      reviewIndex = (next + reviewSlides.length) % reviewSlides.length;
+      reviewSlides.forEach(function (slide, i) {
+        var active = i === reviewIndex;
+        slide.classList.toggle("is-active", active);
+        slide.setAttribute("aria-hidden", String(!active));
+      });
+      reviewDots.forEach(function (dot, i) {
+        dot.classList.toggle("is-active", i === reviewIndex);
+      });
+    }
+    function stopReviews() {
+      if (reviewTimer) { window.clearInterval(reviewTimer); reviewTimer = null; }
+    }
+    function startReviews() {
+      if (reduceMotion || reviewSlides.length < 2) return;
+      stopReviews();
+      reviewTimer = window.setInterval(function () { showReview(reviewIndex + 1); }, 5200);
+    }
+    var prevBtn = reviewsCarousel.querySelector("[data-review-prev]");
+    var nextBtn = reviewsCarousel.querySelector("[data-review-next]");
+    if (prevBtn) prevBtn.addEventListener("click", function () { showReview(reviewIndex - 1); startReviews(); });
+    if (nextBtn) nextBtn.addEventListener("click", function () { showReview(reviewIndex + 1); startReviews(); });
+    reviewDots.forEach(function (dot) {
+      dot.addEventListener("click", function () {
+        showReview(parseInt(dot.getAttribute("data-review-dot"), 10) || 0);
+        startReviews();
+      });
+    });
+    reviewsCarousel.addEventListener("pointerenter", stopReviews);
+    reviewsCarousel.addEventListener("pointerleave", startReviews);
+    reviewsCarousel.addEventListener("focusin", stopReviews);
+    reviewsCarousel.addEventListener("focusout", startReviews);
+    showReview(0);
+    startReviews();
+  }
+
+  /* Spa dos Pés: o vídeo roda em loop e sem som atrás da arte; clique/toque (e Enter/Espaço) alterna entre a arte e o vídeo — no desktop, o hover revela via CSS */
+  var spaMedia = document.querySelector("[data-spa-media]");
+  if (spaMedia) {
+    var spaVideo = spaMedia.querySelector(".spa-media-video");
+    function setSpaRevealed(revealed) {
+      spaMedia.classList.toggle("is-revealed", revealed);
+      spaMedia.setAttribute("aria-pressed", String(revealed));
+      if (revealed && spaVideo) {
+        var p = spaVideo.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+    }
+    spaMedia.addEventListener("click", function () {
+      setSpaRevealed(!spaMedia.classList.contains("is-revealed"));
+    });
+    spaMedia.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        setSpaRevealed(!spaMedia.classList.contains("is-revealed"));
+      }
+    });
+  }
+
+  /* Gift Card do pop-up: fechado todo verde só com o logo; toque/clique abre e fecha na vertical, em três partes (no desktop, o hover abre via CSS) */
+  var giftCard = document.querySelector(".gift-card-interactive");
+  if (giftCard) {
+    var giftScene = giftCard.querySelector(".gift-scene");
+    var giftToggle = giftCard.querySelector(".gift-toggle");
+    function setGiftOpen(open) {
+      giftCard.classList.toggle("is-open", open);
+      if (giftToggle) {
+        giftToggle.setAttribute("aria-expanded", String(open));
+        giftToggle.textContent = open ? "Fechar o cartão" : "Abrir o cartão";
+      }
+    }
+    if (giftScene) {
+      giftScene.addEventListener("click", function (event) {
+        if (event.target.closest("a")) return;
+        setGiftOpen(!giftCard.classList.contains("is-open"));
+      });
+    }
+    if (giftToggle) {
+      giftToggle.addEventListener("click", function () {
+        setGiftOpen(!giftCard.classList.contains("is-open"));
+      });
+    }
+  }
+
+  /* Pop-up Natal: aparece ao entrar, uma vez por visita (sessão) */
+  var natalModal = document.getElementById("natal-popup");
+  if (natalModal) {
+    var NATAL_KEY = "yalu-natal-popup-visto";
+    var natalSeen = false;
+    try { natalSeen = sessionStorage.getItem(NATAL_KEY) === "1"; } catch (e) { natalSeen = false; }
+    var natalCloseBtn = natalModal.querySelector(".natal-close");
+    var lastNatalFocus = null;
+    function markNatalSeen() {
+      try { sessionStorage.setItem(NATAL_KEY, "1"); } catch (e) {}
+    }
+    function openNatal() {
+      if (natalSeen) return;
+      if (document.body.classList.contains("showing-natal")) return;
+      lastNatalFocus = document.activeElement;
+      natalModal.hidden = false;
+      // força reflow para a transição/classe funcionar de forma consistente
+      void natalModal.offsetWidth;
+      natalModal.classList.add("open");
+      document.body.classList.add("modal-open");
+      if (natalCloseBtn) natalCloseBtn.focus();
+    }
+    function closeNatal() {
+      natalModal.classList.remove("open");
+      natalModal.hidden = true;
+      if (!catalogModal || !catalogModal.classList.contains("open")) {
+        document.body.classList.remove("modal-open");
+      }
+      markNatalSeen();
+      natalSeen = true;
+      if (lastNatalFocus && lastNatalFocus.focus) {
+        try { lastNatalFocus.focus(); } catch (e) {}
+      }
+    }
+    natalModal.querySelectorAll("[data-close-natal]").forEach(function (el) {
+      el.addEventListener("click", closeNatal);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && natalModal.classList.contains("open")) closeNatal();
+    });
+    // Easter egg: o presentinho ao lado de "Agendar" reabre o pop-up da campanha
+    document.querySelectorAll("[data-open-natal]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        if (document.body.classList.contains("showing-natal")) return;
+        var navEl = document.getElementById("menu-principal");
+        if (navEl) navEl.classList.remove("open");
+        var menuToggle = document.querySelector(".menu-toggle");
+        if (menuToggle) {
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Abrir menu");
+          menuToggle.textContent = "☰";
+        }
+        lastNatalFocus = el;
+        natalModal.hidden = false;
+        void natalModal.offsetWidth;
+        natalModal.classList.add("open");
+        document.body.classList.add("modal-open");
+        if (natalCloseBtn) natalCloseBtn.focus();
+      });
+    });
+    // "Ver a campanha" também marca como visto antes de navegar
+    var natalCta = natalModal.querySelector('a[href="natal.html"]');
+    if (natalCta) natalCta.addEventListener("click", markNatalSeen);
+    if (!natalSeen) {
+      window.setTimeout(openNatal, 380);
+    }
+  }
+
+  /* Páginas do site: home (institucional) e início (campanha de Natal — natal.html) */
+  var homeView = document.getElementById("view-home");
+  var natalView = document.getElementById("view-natal");
+  var siteHeader = document.querySelector(".site-header");
+  var siteFooter = document.querySelector(".site-footer");
+  var floatingCta = document.querySelector(".floating-cta");
+  var HOME_TITLE = document.title;
+  function setPageHash(hash) {
+    try { history.pushState(null, "", hash); } catch (e) {
+      try { location.hash = hash; } catch (e2) {}
+    }
+  }
+  function showNatalPage() {
+    if (!natalView || !homeView) return;
+    document.body.classList.add("showing-natal");
+    natalView.hidden = false;
+    homeView.hidden = true;
+    if (siteHeader) siteHeader.hidden = true;
+    if (siteFooter) siteFooter.hidden = true;
+    if (floatingCta) floatingCta.hidden = true;
+    document.title = "Natal Yalu — Campanha de Natal | Yalu Brasil";
+    window.scrollTo(0, 0);
+  }
+  function showHomePage() {
+    document.body.classList.remove("showing-natal");
+    if (natalView) natalView.hidden = true;
+    if (homeView) homeView.hidden = false;
+    if (siteHeader) siteHeader.hidden = false;
+    if (siteFooter) siteFooter.hidden = false;
+    if (floatingCta) floatingCta.hidden = false;
+    document.title = HOME_TITLE;
+    window.scrollTo(0, 0);
+  }
+  /* Botão flutuante "Fale com a Yalu": ao chegar ao rodapé, ele sobe e fica acima do rodapé, sem cobrir o crédito "Feito por: @lastronode" */
+  var ctaLiftTicking = false;
+  function liftFloatingCta() {
+    ctaLiftTicking = false;
+    if (!floatingCta || !siteFooter) return;
+    if (floatingCta.hidden || siteFooter.hidden) {
+      floatingCta.style.bottom = "";
+      return;
+    }
+    var base = window.innerWidth <= 520 ? 14 : 20;
+    var footerRect = siteFooter.getBoundingClientRect();
+    if (footerRect.top < window.innerHeight) {
+      var lift = window.innerHeight - footerRect.top;
+      floatingCta.style.bottom = (base + lift) + "px";
+    } else {
+      floatingCta.style.bottom = "";
+    }
+  }
+  function requestCtaLift() {
+    if (!ctaLiftTicking) {
+      ctaLiftTicking = true;
+      window.requestAnimationFrame(liftFloatingCta);
+    }
+  }
+  window.addEventListener("scroll", requestCtaLift, { passive: true });
+  window.addEventListener("resize", requestCtaLift);
+  liftFloatingCta();
+
+  document.querySelectorAll("[data-ver-campanha]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      // Dentro do site, a campanha abre como a página início (natal.html);
+      // o href natal.html segue valendo para a hospedagem com os dois arquivos.
+      event.preventDefault();
+      if (natalModal && natalModal.classList.contains("open")) {
+        natalModal.classList.remove("open");
+        natalModal.hidden = true;
+        document.body.classList.remove("modal-open");
+      }
+      showNatalPage();
+      setPageHash("#inicio");
+    });
+  });
+  document.querySelectorAll("[data-go-home]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      showHomePage();
+      setPageHash("#home");
+    });
+  });
+  window.addEventListener("hashchange", function () {
+    if (location.hash === "#inicio" || location.hash === "#natal") showNatalPage();
+    else if (location.hash === "#home" && document.body.classList.contains("showing-natal")) showHomePage();
+  });
+  if (location.hash === "#inicio" || location.hash === "#natal") showNatalPage();
+})();
+</script>
+</body>
+</html>

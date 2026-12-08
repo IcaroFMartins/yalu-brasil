@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#FAF7F2" />
+<meta name="description" content="Natal Yalu — Um presente para sentir-se bem. Campanha de Natal da Yalu Brasil: Yalu Glow Basic, Yalu Glow Premium e Gift Card do ritual completo de fim de ano." />
+<link rel="icon" href="data:," />
+<title>Natal Yalu — Campanha de Natal | Yalu Brasil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --teal:#49656B;
+  --teal-dark:#344E53;
+  --peach:#FDE4DA;
+  --sand:#E6CBAA;
+  --paper:#FAF7F2;
+  --white:#FFF9F2;
+  --earth:#6B4E3D;
+  --body:#5C4A3E;
+  --line:#D9C9B9;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"DM Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--body);font-family:var(--sans);font-size:15.5px;line-height:1.65;background:var(--paper)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2{font-family:var(--serif);color:var(--teal);font-weight:600;letter-spacing:-.02em;margin:0}
+.camp-page{padding:0 0 84px;background:linear-gradient(180deg,#F2E8D8 0%,var(--paper) 340px);min-height:100vh}
+.camp-topbar{width:min(1120px,calc(100% - 48px));margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 6px;flex-wrap:wrap}
+.camp-topbar .camp-brand img{width:170px;height:auto}
+.camp-home-link{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 18px;border-radius:40px;border:1px solid var(--teal);color:var(--teal);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:rgba(255,249,242,.7);transition:.2s ease}
+.camp-home-link:hover{background:var(--peach);color:var(--earth)}
+.camp-hero{width:min(1120px,calc(100% - 48px));margin:26px auto 0;background:linear-gradient(135deg,var(--teal-dark) 0%,var(--teal) 58%,#5A7A80 100%);color:var(--white);border-radius:26px;padding:clamp(34px,5vw,56px);position:relative;overflow:hidden;box-shadow:0 24px 48px rgba(52,78,83,.25)}
+.camp-hero::after{content:"";position:absolute;right:-46px;top:-46px;width:190px;height:190px;border-radius:50%;background:rgba(253,228,218,.22);pointer-events:none}
+.natal-kicker{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--peach);margin-bottom:12px}
+.natal-kicker::before{content:"";width:22px;height:1px;background:var(--peach);display:inline-block}
+.camp-hero h1{color:var(--white);font-size:clamp(40px,5.4vw,58px);line-height:1.05}
+.camp-hero h1 em{color:var(--peach);font-weight:500}
+.natal-subtitle{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.4;color:#FDEFE8;margin:8px 0 0}
+.camp-hero p.camp-lead{position:relative;z-index:1;margin:16px 0 0;max-width:560px;font-size:15.5px;line-height:1.75;color:#F3EAE0}
+.camp-grid{width:min(1120px,calc(100% - 48px));margin:26px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.camp-card{background:rgba(255,249,242,.78);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:28px 24px 26px;box-shadow:0 16px 32px rgba(107,78,61,.1);-webkit-backdrop-filter:blur(14px) saturate(125%);backdrop-filter:blur(14px) saturate(125%);display:flex;flex-direction:column}
+.camp-card h2{font-size:24px;line-height:1.2;text-align:center}
+.camp-card-tag{align-self:center;display:inline-flex;align-items:center;min-height:26px;padding:4px 13px;margin-bottom:12px;border:1px solid var(--line);border-radius:30px;background:var(--paper);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);white-space:nowrap}
+.natal-price-big{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--teal);white-space:nowrap}
+.natal-tag{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);white-space:nowrap}
+.camp-card p{font-size:14px;line-height:1.65}
+.camp-lead{margin:0 0 12px;text-align:center}
+.camp-lead strong{color:var(--teal);font-size:15px}
+.camp-desc{margin:0 0 16px;text-align:center}
+.camp-features{list-style:none;margin:2px 0 18px;padding:14px 2px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:9px;text-align:left;width:100%}
+.camp-features li{display:flex;align-items:baseline;gap:9px;font-size:13.5px;line-height:1.5}
+.camp-features li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal);flex:none;transform:translateY(-2px)}
+.gift-price-value--teal{background:linear-gradient(160deg,var(--teal) 0%,var(--teal-dark) 100%);color:#FDEFE8;border-color:rgba(253,228,218,.5);box-shadow:0 12px 26px rgba(52,78,83,.3),0 0 0 4px rgba(73,101,107,.14)}
+.natal-wa{display:inline-flex;align-items:center;gap:7px;margin-top:auto;align-self:stretch;justify-content:center;min-height:38px;padding:8px 16px;border-radius:40px;background:var(--teal);color:var(--white);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.2s ease}
+.natal-wa:hover{background:var(--teal-dark);transform:translateY(-1px)}
+.camp-gift{background:linear-gradient(180deg,#FBE9DC 0%,var(--peach) 100%);border:2px solid #C9A44C;box-shadow:0 0 0 4px rgba(216,185,120,.28),0 20px 40px rgba(146,104,20,.22)}
+.camp-gift .camp-card-tag{border-color:rgba(201,164,76,.55);color:#3A4024;background:rgba(255,249,242,.75)}
+.camp-gift .camp-features{border-top-color:rgba(58,64,36,.2)}
+.camp-gift .camp-features li::before{background:#8A7A3A}
+.camp-gift .gift-note,.camp-gift .gift-meta{text-align:center}
+.camp-gift h2{color:#3A4024}
+.camp-gift .natal-wa{background:#3A4024}
+.camp-gift .natal-wa:hover{background:#2E331B}
+.gift-price{display:flex;justify-content:center;margin:16px 0 6px}
+.gift-price-value{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#3A4024 0%,#2E331B 100%);color:#F3D98B;border:1px solid rgba(216,185,120,.55);border-radius:999px;padding:12px 34px 14px;font-family:var(--serif);font-size:38px;font-weight:700;line-height:1;white-space:nowrap;box-shadow:0 12px 26px rgba(58,64,36,.32),0 0 0 4px rgba(216,185,120,.18)}
+.gift-note{margin:0 0 8px;font-size:13px;line-height:1.6;color:#5A4632;font-style:italic}
+.gift-note strong{font-style:normal}
+.gift-meta{margin:0 0 18px;font-size:12.5px;color:var(--earth)}
+.camp-foot{width:min(1120px,calc(100% - 48px));margin:30px auto 0;display:flex;justify-content:center}
+@media (max-width:860px){
+  .camp-grid{grid-template-columns:1fr}
+  .camp-card .natal-wa{align-self:stretch;justify-content:center}
+}
+@media (max-width:480px){
+  .gift-price-value{font-size:34px;padding:11px 28px 13px}
+}
+
+/* ---------- Refinamento responsivo Natal Yalu ---------- */
+html,body{max-width:100%;overflow-x:clip}
+.camp-topbar,.camp-hero,.camp-grid,.camp-foot{width:min(1120px,calc(100% - clamp(36px,8vw,96px)))}
+.camp-grid{align-items:stretch}
+.camp-card{min-width:0;height:100%;padding:clamp(22px,2.4vw,28px) clamp(18px,2vw,24px)}
+.camp-card h2{min-height:2.4em;display:flex;align-items:center;justify-content:center}
+.camp-features{flex:1}
+.camp-card .natal-wa{width:100%;text-align:center}
+.camp-hero h1{overflow-wrap:anywhere}
+@media (min-width:700px) and (max-width:1020px){
+  .camp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .camp-card:last-child{grid-column:1/-1;max-width:calc(50% - 9px);width:100%;justify-self:center}
+}
+@media (max-width:699px){
+  .camp-topbar,.camp-hero,.camp-grid,.camp-foot{width:calc(100% - 36px)}
+  .camp-topbar{padding-top:16px;gap:12px}
+  .camp-topbar .camp-brand img{width:148px}
+  .camp-home-link{min-height:40px;padding:7px 13px;font-size:10px}
+  .camp-hero{margin-top:18px;padding:30px 24px;border-radius:22px}
+  .camp-hero h1{font-size:clamp(38px,10vw,48px)}
+  .camp-hero p.camp-lead{font-size:14px}
+  .camp-grid{grid-template-columns:1fr;gap:14px;margin-top:18px}
+  .camp-card,.camp-card:last-child{grid-column:auto;max-width:none;width:100%;padding:24px 20px}
+  .camp-card h2{min-height:0;font-size:23px}
+  .gift-price-value{font-size:34px;padding:11px 28px 13px}
+}
+@media (max-width:380px){
+  .camp-topbar,.camp-hero,.camp-grid,.camp-foot{width:calc(100% - 28px)}
+  .camp-hero{padding:26px 19px}
+  .camp-card{padding:22px 17px}
+  .camp-card-tag{font-size:9px;letter-spacing:.1em}
+  .gift-price-value{font-size:31px;padding-inline:24px}
+}
+
+</style>
+</head>
+<body>
+<main class="camp-page" id="inicio">
+  <div class="camp-topbar">
+    <a class="camp-brand" href="index.html" aria-label="Yalu Brasil — home"><img src="assets/logo-wide.png" alt="Yalu Brasil" /></a>
+    <a class="camp-home-link" href="index.html"><span aria-hidden="true">←</span> home</a>
+  </div>
+  <div class="camp-hero">
+    <span class="natal-kicker">Campanha de Natal · início</span>
+    <h1>Natal <em>Yalu</em></h1>
+    <p class="natal-subtitle">Um presente para sentir-se bem.</p>
+    <p class="camp-lead">Preparamos rituais especiais para presentear — e se presentear — neste Natal. Conheça a campanha e escolha o seu momento de cuidado.</p>
+  </div>
+  <div class="camp-grid">
+    <article class="camp-card">
+      <span class="camp-card-tag">Skincare Basic</span>
+      <h2>Yalu Glow Basic</h2>
+      <div class="gift-price" aria-label="Valor do Yalu Glow Basic: 149 reais">
+        <span class="gift-price-value gift-price-value--teal">R$ 149</span>
+      </div>
+      <p class="camp-lead"><strong>45 min a 1h</strong></p>
+      <ul class="camp-features">
+        <li>Higienização</li>
+        <li>Vapor</li>
+        <li>Cuidados preparatórios da pele</li>
+      </ul>
+      <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20plano%20Yalu%20Glow%20Basic%20%28Skincare%20Basic%20%E2%80%94%20R%24%20149%2C%2045%20min%20a%201h%29.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero este plano <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="camp-card">
+      <span class="camp-card-tag">Skincare Premium</span>
+      <h2>Yalu Glow Premium</h2>
+      <div class="gift-price" aria-label="Valor do Yalu Glow Premium: 247 reais">
+        <span class="gift-price-value gift-price-value--teal">R$ 247</span>
+      </div>
+      <p class="camp-lead"><strong>1h a 1h20</strong></p>
+      <ul class="camp-features">
+        <li>Protocolo completo</li>
+        <li>Extração de comedões</li>
+        <li>Peeling de diamante</li>
+        <li>Alta frequência</li>
+        <li>Ozônio</li>
+      </ul>
+      <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20plano%20Yalu%20Glow%20Premium%20%28Skincare%20Premium%20%E2%80%94%20R%24%20247%2C%201h%20a%201h20%29.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero este plano <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="camp-card camp-gift">
+      <span class="camp-card-tag">Ritual completo</span>
+      <h2>Gift Card</h2>
+      <div class="gift-price" aria-label="Valor do Gift Card: 527 reais">
+        <span class="gift-price-value">R$ 527</span>
+      </div>
+      <p class="camp-desc"><strong>Cartão físico — não é virtual.</strong> Um presente para entregar em mãos, com laço e foto personalizada.<br /><strong>Ritual completo de fim de ano:</strong></p>
+      <ul class="camp-features">
+        <li>Skincare Premium</li>
+        <li>Massagem</li>
+        <li>Esmaltação de pé e mão simples</li>
+      </ul>
+      <p class="gift-note"><strong>Adendo:</strong> confecção de gift card personalizado com foto para presentear quem a gente ama.</p>
+      <p class="gift-meta">Agendamento até 12 de fevereiro de 2027.</p>
+      <a class="natal-wa" href="https://wa.me/5551989286682?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20da%20campanha%20de%20Natal%20no%20site%20da%20Yalu%20Brasil%20e%20quero%20o%20Gift%20Card%20%E2%80%94%20Ritual%20completo%20de%20fim%20de%20ano.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer">Quero o Gift Card <span aria-hidden="true">↗</span></a>
+    </article>
+  </div>
+  <div class="camp-foot">
+    <a class="camp-home-link" href="index.html"><span aria-hidden="true">←</span> Voltar para home</a>
+  </div>
+</main>
+</body>
+</html>
